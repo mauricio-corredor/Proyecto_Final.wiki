@@ -2,4 +2,4 @@
 
 [01. Semana 1]()
 * [Epicas y Features]()
-* [Acta de constitución del proyecto]()
+* [Acta de constitución del proyecto](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Acta-de-constitución-del-proyecto)
