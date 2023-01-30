@@ -16,10 +16,10 @@ A continuación se realiza un resumen de las **épicas** y de las **funcionalida
 |||Acceso a información de orden de compra|Los vendedores podrán interactuar con los registros de la base de datos de las ordenes de compra, de tal manera que se pueda hacer gestión de la información de las ordenes (modificar, crear aumentar cantidades o retirar productos de la orden).|
 |||Documentar el resultado de la visita|Los vendedores podrán documentar los resultados de la visita a clientes en los aspectos requeridos por la compañía para posterior análisis de los requerimientos de clientes y alinear con los objetivos de ventas.|
 |||Gestion de clientes (tiendas)|Se requiere que la subgerencia operativa gestione los clientes a través de la interacción con las bases de datos de clientes y así, permitir que la compañía diseñe estrategias de mercadeo mas efectivas.|
-|Móvil|Gestionar el seguimiento de entregas|||
-|||||
-|||||
-|||||
+|Móvil|Gestionar el seguimiento de entregas|Acceso a la información de entregas para transportadores|se espera que los transportadores tengan acceso a la información de las entregas y rutas del día, para seguir la ruta establecida por el sistema.|
+|||Documentar estado de una entrega|Se espera que los transportadores documenten el estado de las entregas para que el subgerente de operaciones logísticas pueda revisar en línea las condiciones de las entregas y dejar un historial de seguimiento en caso de requerirse.|
+|||Acceso a la documentación de entregas|Se desea que la subgerencia de operaciones tenga acceso a la información cargada en el sistema por los transportadores, para tener control de las entregas de los pedidos y hacer planes de mejora para el proceso de entregas.|
+|||Documentar el cambio en entregas|El transportador debe tener la posibilidad de registrar cualquier cambio en la entrega debido a que el producto llega en mal estado, rechazo por parte del cliente entre otros.|
 
 
 
