@@ -12,6 +12,11 @@ A continuación se realiza un resumen de las **épicas** y de las **funcionalida
 |||Visualización de planes de ventas|La característica permitirá que la sugerencia de operaciones logre tener acceso a la información de planes de ventas para determinar las acciones requeridas para asignación de dichos planes a vendedores. |
 |||Mapa de zonas y clientes|Los interesados de la parte operativa tendrán en sus manos una herramienta que les permitirá ver un mapa las zonas y clientes para que se pueda lograr una distribución optima de los vendedores.|
 |||Distribución geográfica de fuerza de ventas|Asignación de carga de trabajo a un vendedor para lograr distribuir de manera uniforme la fuerza de ventas dependiendo de la ubicación geográfica de los clientes. La asignación seria realizada por la subgerencia operativa.|
+|Móvil|Proceso de ventas|Acceso a información de bodegas por parte del vendedor|Esta característica le permitirá a la fuerza de ventas tener acceso a la información de las bodegas de la compañía para consultar si un producto específico existe en el inventario y así poder comprometer su venta al cliente.|
+|||Acceso a información de orden de compra|Los vendedores podrán interactuar con los registros de la base de datos de las ordenes de compra, de tal manera que se pueda hacer gestión de la información de las ordenes (modificar, crear aumentar cantidades o retirar productos de la orden).|
+|||Documentar el resultado de la visita|Los vendedores podrán documentar los resultados de la visita a clientes en los aspectos requeridos por la compañía para posterior análisis de los requerimientos de clientes y alinear con los objetivos de ventas.|
+|||Gestion de clientes (tiendas)|Se requiere que la subgerencia operativa gestione los clientes a través de la interacción con las bases de datos de clientes y así, permitir que la compañía diseñe estrategias de mercadeo mas efectivas.|
+|Móvil|Gestionar el seguimiento de entregas|||
 |||||
 |||||
 |||||
