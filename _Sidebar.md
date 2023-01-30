@@ -2,7 +2,7 @@
 
 [01. Semana 1]()
 * [Epicas y Features](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Épicas-y-Features)
-* [Acta de constitución del proyecto](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Acta-de-constitución-del-proyecto)
+* [Acta de constitución del proyecto](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Acta-de-constitucion-del-proyecto)
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-1)
 
 [02. Semana 2]()
