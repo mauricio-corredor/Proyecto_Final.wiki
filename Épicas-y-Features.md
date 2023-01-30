@@ -1,5 +1,6 @@
 A continuación se realiza un resumen de las **épicas** y de las **funcionalidades** (features) que se estipulan tanto para la aplicación móvil como para la aplicación web.
 
+### 1. Tabla épicas y features
 
 |Aplicación|Épica|Feature|Descripción feature|
 |--|--|--|--|
@@ -20,6 +21,10 @@ A continuación se realiza un resumen de las **épicas** y de las **funcionalida
 |||Documentar estado de una entrega|Se espera que los transportadores documenten el estado de las entregas para que el subgerente de operaciones logísticas pueda revisar en línea las condiciones de las entregas y dejar un historial de seguimiento en caso de requerirse.|
 |||Acceso a la documentación de entregas|Se desea que la subgerencia de operaciones tenga acceso a la información cargada en el sistema por los transportadores, para tener control de las entregas de los pedidos y hacer planes de mejora para el proceso de entregas.|
 |||Documentar el cambio en entregas|El transportador debe tener la posibilidad de registrar cualquier cambio en la entrega debido a que el producto llega en mal estado, rechazo por parte del cliente entre otros.|
+
+### 2. Herramienta de diseño gráfica utilizada : Miro (acceder [aquí](https://miro.com/welcomeonboard/bmc3NHpBb0ZDZXZWeU5mN3FPWnBpNXViYjllTTZKcFRjdmlVNmU3aVJwS2xuS0RPYnBRRmducElXWmVRMzRSNHwzMDc0NDU3MzYyNjc1NTYwMDY3fDI=?share_link_id=350071339644))
+
+![image](https://user-images.githubusercontent.com/78182716/215366144-89ac071b-902e-4980-a15f-bb46a667be47.png)
 
 
 
