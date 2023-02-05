@@ -1,3 +1,3 @@
 1. En el siguiente enlace puede acceder al documento en PDF.
 
-    * [Link al documento](https://uniandes-my.sharepoint.com/:b:/g/personal/d_moreno11_uniandes_edu_co/EUl-oEIEUTpGrFLFOdROKMYBLqIzjFsJPZy8cl_u7oK27g?e=xLVZXJ)
+    * [Estrategia_pruebas_Entrega_Semana_2.pdf](https://github.com/mauricio-corredor/Proyecto_Final/files/10611918/Estrategia_pruebas_Entrega_Semana_2.pdf)
