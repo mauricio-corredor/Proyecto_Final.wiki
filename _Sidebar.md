@@ -7,6 +7,12 @@
 
 [02. Semana 2]()
 
+* [Documento de Alcance](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Epicas-y-Features)
+* [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Acta-de-constitucion-del-proyecto)
+* [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Epicas-y-Features)
+* [Visión de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Epicas-y-Features)
+* [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-2)
+
 [03. Semana 3]()
 
 [04. Semana 4]()
