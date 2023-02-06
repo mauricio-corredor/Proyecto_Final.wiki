@@ -1,4 +1,4 @@
-## Escenarios de arquitectura | Proyecto: Aplicación CCP
+en le siguiente enlace se puede acceder al documento en PDF.
 
 ## 1. Objetivos
 1. Crecer un 25% cada año en el número de ordenes de compra puesta por los vendedores durante los 2 primeros años.
