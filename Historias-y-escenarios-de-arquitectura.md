@@ -1,5 +1,21 @@
 ## Escenarios de arquitectura | Proyecto: Aplicación CCP
 
+## 1. Objetivos
+1. Crecer un 25% cada año en el número de ordenes de compra puesta por los vendedores durante los 2 primeros años.
+2. Crecer un 15% cada año en el número de clientes surtidos por CCP durante los primeros 3 años.
+3. Crecer un 10% cada año en el número de productos vendidos por CCP durante los primeros 3 años.
+
+## 2. Restricciones de negocio
+1. El cliente solo cuenta con presupuesto para 4 meses para el diseño de la solución y 7 semanas para su implementación.
+2. La solución tiene que estar presente en los 5 países donde opera CPP.
+
+## 3. Restricciones de tecnología
+1. El stack de lenguajes debe ser Nestjs, Angular y kotlin pues el equipo de desarrollo compuesto por 4 integrantes domina dichas tecnologías.
+2. La aplicación para cliente móvil debe ser nativa para android.
+3. Usaremos AWS como proveedor de nube pues el cliente no cuenta con
+infraestructura on-premise
+
+
 |ID|HUA-001|
 |--|--|
 |Nombre|Consultar producto en bodega|
