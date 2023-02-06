@@ -1,4 +1,4 @@
-en le siguiente enlace se puede acceder al [documento en PDF](https://uniandes-my.sharepoint.com/:b:/r/personal/r_arango_uniandes_edu_co/Documents/Hoja_de_trabajo_Entrega_semana_2.pdf?csf=1&web=1&e=cgCdez).
+En el siguiente enlace se puede acceder al [documento en PDF](https://uniandes-my.sharepoint.com/:b:/r/personal/r_arango_uniandes_edu_co/Documents/Hoja_de_trabajo_Entrega_semana_2.pdf?csf=1&web=1&e=cgCdez).
 
 ## 1. Objetivos
 1. Crecer un 25% cada año en el número de ordenes de compra puesta por los vendedores durante los 2 primeros años.
