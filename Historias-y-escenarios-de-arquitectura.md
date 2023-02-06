@@ -74,9 +74,9 @@ Respuesta esperada|Se registra el pedido correctamente|
 
 ## 5. Escenarios de arquitectura | Proyecto: Aplicación CCP
 
-1. Yo como vendedor cuando hago la consulta por la existencia de un producto en bodega espero que se me retorne información sobre la existencia del producto en bodega. Esto en menos de 2 segundos durante operación normal.
-2. Yo como vendedor cuando hago la consulta por un pedido en particular espero que se me retorne información sobre dicho pedido. Esto debe suceder el 99.99% de las veces durante las 7am a 5pm de lunes a viernes.
-3. Yo como vendedor cuando hago la solicitud de crear un pedido en particular espero que se registre efectivamente la información sobre dicho pedido. Esto debe suceder el 99.99% de las veces durante las 7am a 5pm de lunes a viernes.
-4. Yo como vendedor cuando hago la solicitud de crear un pedido en particular espero que se registre efectivamente la información sobre dicho pedido. Esto debe soportar hasta 30 solicitudes por minuto durante operación normal.
-5. Yo como vendedor cuando hago la solicitud de crear un pedido en particular espero que se registre efectivamente la información sobre dicho pedido. Esto debe soportar hasta 100 solicitudes por minuto durante operación estresada.
+1. Yo **como** vendedor **cuando** hago la consulta por la existencia de un producto en bodega **espero** que se me retorne información sobre la existencia del producto en bodega. **Esto** en menos de 2 segundos **durante** operación normal.
+2. Yo **como** vendedor **cuando** hago la consulta por un pedido en particular **espero** que se me retorne información sobre dicho pedido. **Esto** debe suceder el 99.99% de las veces **durante** las 7am a 5pm de lunes a viernes.
+3. Yo **como** vendedor **cuando** hago la solicitud de crear un pedido en particular **espero** que se registre efectivamente la información sobre dicho pedido. **Esto** debe suceder el 99.99% de las veces **durante** las 7am a 5pm de lunes a viernes.
+4. Yo **como** vendedor **cuando** hago la solicitud de crear un pedido en particular **espero** que se registre efectivamente la información sobre dicho pedido. **Esto** debe soportar hasta 30 solicitudes por minuto **durante** operación normal.
+5. Yo **como** vendedor **cuando** hago la solicitud de crear un pedido en particular **espero** que se registre efectivamente la información sobre dicho pedido. **Esto** debe soportar hasta 100 solicitudes por minuto **durante** operación estresada.
 
