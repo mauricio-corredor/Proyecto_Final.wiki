@@ -2,6 +2,7 @@
 | Identificador | HU06_MOVIL |
 |---------------|-------|
 | **Nombre** | Consulta de Clientes Asignados|
+| **Prioridad** | 14 |
 | **Descripción** | Como Vendedor deseo consultar únicamente los clientes que tengo asignados para acceder a su historial y crear ordenes de compra y así evitar acceder a clientes no asignados o que otros vendedores accedan a los que tengo asignados |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * La aplicación deberá mostrar unicamente los clientes que el vendedor con la sesión validada tiene asignados.|
