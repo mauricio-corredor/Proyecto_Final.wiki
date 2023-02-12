@@ -3,6 +3,7 @@
 | Identificador | HU07_WEB |
 |---------------|-------|
 | **Nombre** | Gestión de Productos|
+| **Prioridad** | 3 |
 | **Descripción** | Como Gerente de compras quiero buscar productos por sus atributos a través de una aplicación web para poder contactar al proveedor o fabricante para su respectiva compra o gestión. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * El formulario de creación o modificación de búsqueda de productos solo debe poder verse por el gerente de compras desde la aplicación web.|
