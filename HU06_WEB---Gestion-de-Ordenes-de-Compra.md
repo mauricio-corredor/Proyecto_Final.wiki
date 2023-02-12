@@ -1,5 +1,5 @@
 
-| Identificador | HU07_WEB |
+| Identificador | HU06_WEB |
 |---------------|-------|
 | Nombre | Gestion de Ordenes de Compra |
 | Descripción | Como Gerente de Ventas quiero poder visualizar las órdenes de compra por vendedor para poder analizar sus rendimientos y poder el proceso de ventas. |
