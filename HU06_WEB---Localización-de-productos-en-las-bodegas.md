@@ -1,5 +1,5 @@
 
-| Identificador | WEB_HU06 |
+| Identificador | HU06_WEB |
 |---------------|-------|
 | Nombre | Localización de productos en las bodegas |
 | Descripción | Como Subgerente logistico quiero identificar la localizacion fisica de un producto en especifico en las bodegas, basado en sus atributos para posteriormente poder realizar el despacho o asignación a una orden de compra de este producto. |
