@@ -9,3 +9,7 @@
 | | * El listado de productos resultante de la busqueda debe presentarse de tal manera que se pueda seleccionar el producto deseado .|
 | | * Al seleccionar un producto del listado resultado de la busqueda, debe poder verse la bodega donde se encuentra y la cantidad de productos en cada bodega  |
 
+
+| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+
+| **Autor **| Mauricio Corredor |
