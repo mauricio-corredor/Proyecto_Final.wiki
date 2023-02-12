@@ -15,7 +15,7 @@
 
 [03. Semana 3]()
 
-* [Hoja de trabajo escenarios de calidad]()
+* [Hoja de trabajo escenarios de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 
 * [HU_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Alcance)
     * [HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)
