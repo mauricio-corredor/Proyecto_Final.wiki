@@ -34,7 +34,7 @@
     * [HU06_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
 * [HU_Arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-Arquitectura)
-* [Herramientas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-2)
+* [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-3)
 
 [04. Semana 4]()
 
