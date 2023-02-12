@@ -1,6 +1,7 @@
 | Identificador | HU03_WEB|
 |---------------|-------|
 | **Nombre**| **Gestión de Pedidos** |
+| **Prioridad**| 9 |
 | **Descripción**| Como Gerente de compras quiero poder visualizar los pedidos realizado por los vendedores para analizarlos y aprobarlos de ser el caso. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * La información referente a los pedidos solo debe poder verse por el gerente de compras.|
