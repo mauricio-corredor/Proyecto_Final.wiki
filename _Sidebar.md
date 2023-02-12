@@ -15,6 +15,25 @@
 
 [03. Semana 3]()
 
+* [HU_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Alcance)
+    * [HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)
+    * [HU02_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_WEB---Gestion-de-Inventarios)
+    * [HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_WEB---Gestion-de-Pedidos)
+    * [HU04_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_WEB---Gestion-de-Bodegas)
+    * [HU05_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_WEB---Localizaci%C3%B3n-de-productos-en-las-bodegas)
+    * [HU06_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU06_WEB---Gestion-de-Ordenes-de-Compra)
+    * [HU07_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU07_WEB---Gestion-de-Productos)
+* [HU_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-y-escenarios-de-arquitectura)
+    * [HU01_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_MOVIL---Gesti%C3%B3n-de-Ordenes-de-Compra)
+    * [HU02_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_MOVIL---Consulta-de-Productos-en-Bodega)
+    * [HU03_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_MOVIL---Documentacion-de-Visitas)
+    * [HU04_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_MOVIL---Gestion-de-Clientes)
+    * [HU05_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
+
+* [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
+* [HU_Arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-Arquitectura)
+* [Herramientas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-2)
+
 [04. Semana 4]()
 
 [05. Semana 5]()
