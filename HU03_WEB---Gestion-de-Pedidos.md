@@ -1,4 +1,4 @@
-| Identificador | HU03 - Gestión de Pedidos|
+| Identificador | HU03_WEB|
 |---------------|-------|
 | **Nombre**| **Gestión de Pedidos** |
 | **Descripción**| Como Gerente de compras quiero poder visualizar los pedidos realizado por los vendedores para analizarlos y aprobarlos de ser el caso. |
