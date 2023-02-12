@@ -2,7 +2,8 @@
 | Identificador | HU04_WEB |
 |---------------|-------|
 | **Nombre** | Gestión de Bodegas|
-| **Descripción** | Como subgerente de Logística quiero poder agregar nuevas bodegas con todos sus detalles para poder ampliar el almacenamiento de los productos. |
+| **Prioridad**| 2 |
+| **Descripción** | Como subgerente de logística quiero poder agregar nuevas bodegas al sistema para poder ampliar la planta de almacenamiento y por ende la capacidad de almacenado de productos para la compañía. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * El formulario de creación o modificación de bodegas solo debe poder verse por el subgerente de operaciones logísticas.|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de las bodegas |
