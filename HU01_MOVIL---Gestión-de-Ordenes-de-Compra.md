@@ -10,3 +10,8 @@
 | | * La información de las ordenes creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional |
 | | * Cada orden de compra debe poder identificarse con un identificador seguro y único |
 | | * Al crear la orden, se debe desplegar en la aplicación la información referente a la orden en cuanto a productos de la orden, el valor total para el cliente y el volumen que requiere dicha orden |
+
+
+| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+
+| **Autor **| Mauricio Corredor |
