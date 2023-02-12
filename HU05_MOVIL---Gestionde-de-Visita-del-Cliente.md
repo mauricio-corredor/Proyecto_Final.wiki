@@ -2,6 +2,7 @@
 | Identificador | HU05_MOVIL |
 |---------------|-------|
 | **Nombre** | Gestión de visita del cliente|
+| **Prioridad** | 12 |
 | **Descripción** | Como Vendedor deseo consultar la el orden optimo de visita a mis clientes para poder tener una mejor gestion del tiempo. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * La aplicación debe permitir seleccionar los cliente desde un listado de clientes y generar el orden de la visita a los clientes.|
