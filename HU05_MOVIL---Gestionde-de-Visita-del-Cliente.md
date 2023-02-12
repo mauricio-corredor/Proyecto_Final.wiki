@@ -9,3 +9,6 @@
 | | * La generación del orden de la visita, debe poder hacerse desde un modulo dedicado a esta gestión|
 
 
+| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+
+| **Autor **| Mauricio Corredor |
