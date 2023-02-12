@@ -10,3 +10,7 @@
 | | * La información de las visitas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * La documentación de las visitas debe poder cargar imágenes referentes a los clientes |
 | | * Cada visita debe poder identificarse con un identificador seguro y único |
+
+| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+
+| **Autor **| Mauricio Corredor |
