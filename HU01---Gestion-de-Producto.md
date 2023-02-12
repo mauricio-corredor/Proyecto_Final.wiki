@@ -1,4 +1,3 @@
-## Historia de usuario detallada HU01
 
 | Identificador | HU01 - Gestión de Producto |
 |---------------|-------|
