@@ -1,5 +1,5 @@
 
-| Identificador | HU05_WEB |
+| Identificador | HU04_WEB |
 |---------------|-------|
 | **Nombre** | Gestión de Bodegas|
 | **Descripción** | Como subgerente de Logística quiero poder agregar nuevas bodegas con todos sus detalles para poder ampliar el almacenamiento de los productos. |
