@@ -33,7 +33,7 @@
     * [HU03_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_MOVIL---Documentacion-de-Visitas)
     * [HU04_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_MOVIL---Gestion-de-Clientes)
     * [HU05_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
-    * [HU06_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
+    * [HU06_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU06_MOVIL---Consulta-de-Clientes-Asignados)
 
 * [HU_Arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-Arquitectura)
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
