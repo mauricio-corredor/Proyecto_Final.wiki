@@ -2,7 +2,8 @@
 | Identificador | HU02_WEB|
 |---------------|-------|
 | **Nombre**| **Gestión de Inventarios** |
-| **Descripción**| Como subgerente de logística quiero gestionar los inventarios de las bodegas para obtener información de los productos que cada bodega tiene. |
+| **Prioridad** | 4 |
+| **Descripción**| Como subgerente de logística quiero poder acceder al inventario general de las bodegas para obtener información relevante como cantidad por bodega total y por bodega de los productos . |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * La información referente a los inventarios solo debe poder verse por el subgerente logisto unicamente  |
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
