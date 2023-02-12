@@ -1,6 +1,5 @@
-## Historia de usuario detallada
 
-| Identificador | HU05 - Gestión de Bodegas |
+| Identificador | WEB_HU05 |
 |---------------|-------|
 | **Nombre** | Gestión de Bodegas|
 | **Descripción** | Como subgerente de Logística quiero poder agregar nuevas bodegas con todos sus detalles para poder ampliar el almacenamiento de los productos. |
@@ -8,7 +7,7 @@
 | | * El formulario de creación o modificación de bodegas solo debe poder verse por el subgerente de operaciones logísticas.|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de las bodegas |
 | | * La información de los pedidos debe desplegarse en una pagina de la aplicación web en formato de tabla.|
-| | * La informacion de las bodegas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
+| | * La información de las bodegas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada bodega debe poder identificarse con un identificador seguro y unico |
 
 
