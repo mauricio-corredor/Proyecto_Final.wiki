@@ -10,3 +10,8 @@
 | | * La información filtrada de los productos debe desplegarse en una pagina independiente, en forma de lista .|
 | | * Para ver el detalle de los productos la lista debe permitir seleccionar el producto a consultar. |
 | | * Los productos deben desplegar dentro de la información de detalle una imagen del producto |encabezando el listado de las propiedades del detalle|
+
+
+| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+
+| **Autor **| Mauricio Corredor |
