@@ -1,5 +1,5 @@
 
-| Identificador | HU01 - Gestión de Producto |
+| Identificador | HU01_WEB |
 |---------------|-------|
 | **Nombre**| **Gestión de Producto** |
 | **Descripción**| Como Gerente de compras quiero gestionar productos que maneja la compañía a través de una aplicación web para poder definir aspectos de cada uno y poder hacer pedidos y vender dichos productos. |
