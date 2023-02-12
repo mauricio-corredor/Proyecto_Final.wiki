@@ -1,5 +1,5 @@
 
-| Identificador | HU02 - Gestión de Inventarios|
+| Identificador | HU02_WEB|
 |---------------|-------|
 | **Nombre**| **Gestión de Inventarios** |
 | **Descripción**| Como subgerente de logística quiero gestionar los inventarios de las bodegas para obtener información de los productos que cada bodega tiene. |
