@@ -15,6 +15,8 @@
 
 [03. Semana 3]()
 
+* [Hoja de trabajo escenarios de calidad]()
+
 * [HU_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Alcance)
     * [HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)
     * [HU02_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_WEB---Gestion-de-Inventarios)
@@ -32,8 +34,9 @@
     * [HU04_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_MOVIL---Gestion-de-Clientes)
     * [HU05_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
     * [HU06_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Gestionde-de-Visita-del-Cliente)
-* [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
+
 * [HU_Arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-Arquitectura)
+* [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
 * [Frameworks y ambientes](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Frameworks-y-ambientes)
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-3)
 
