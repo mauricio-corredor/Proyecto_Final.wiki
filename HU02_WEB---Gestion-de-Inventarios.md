@@ -10,8 +10,6 @@
 | | * La información de los inventarios debe desplegarse en una pagina de la aplicación web en formato de tabla.|
 | | * La información debe ser presentada una vez el subgerente de operaciones logisticas determine los filtros que apliquen, por fabrcante/proveedor y bodega.  |
 | | * La tabla de presentación de la información debe contener la cantidad de productos que existen en cada bodega. |
+| **Mockups**|[[https://user-images.githubusercontent.com/78892041/218346919-77f7f77f-dbbd-4e9d-84aa-66cee3313e3e.png]]|
 
-
-| **Mockups **|[[https://user-images.githubusercontent.com/78892041/218346919-77f7f77f-dbbd-4e9d-84aa-66cee3313e3e.png]]|
-
-| **Autor **| Mauricio Corredor |
+| **Autor**| Mauricio Corredor |
