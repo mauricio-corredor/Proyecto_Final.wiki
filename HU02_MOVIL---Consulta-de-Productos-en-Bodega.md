@@ -8,8 +8,5 @@
 | | * La información de la consulta debe desplegarse en un listado en una pagina independiente|
 | | * El listado de productos resultante de la busqueda debe presentarse de tal manera que se pueda seleccionar el producto deseado .|
 | | * Al seleccionar un producto del listado resultado de la busqueda, debe poder verse la bodega donde se encuentra y la cantidad de productos en cada bodega  |
-
-
-| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
-
-| **Autor **| Mauricio Corredor |
+|**Mockups**|![Diagrams-MOCK_HUM02](https://user-images.githubusercontent.com/78182716/218348903-4908bee9-8fe7-4a57-91e7-f090c5b09f21.png)|
+|**Autor**| D.Moreno |
