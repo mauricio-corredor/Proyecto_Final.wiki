@@ -40,9 +40,9 @@
 * [Frameworks y ambientes](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Frameworks-y-ambientes)
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-3)
 
-**[04. Semana 4]()
+**[04. Semana 4]()**
 
-**[05. Semana 5]()
+**[05. Semana 5]()**
 
 **[06. Semana 6]()**
 
