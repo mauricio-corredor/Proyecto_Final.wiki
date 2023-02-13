@@ -12,6 +12,6 @@
 | | * La tabla de presentación de la información debe contener la cantidad de productos que existen en cada bodega. |
 
 
-| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+| **Mockups **|[[https://user-images.githubusercontent.com/78892041/218346919-77f7f77f-dbbd-4e9d-84aa-66cee3313e3e.png]]|
 
 | **Autor **| Mauricio Corredor |
