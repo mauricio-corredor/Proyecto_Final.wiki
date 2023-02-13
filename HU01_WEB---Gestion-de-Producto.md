@@ -12,6 +12,8 @@
 | | * La creación o modificación de un producto debe persistirse haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada producto debe tener un Identificador Único Seguro|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
-| **Mockups**| [[https://uniandes-my.sharepoint.com/:i:/r/personal/malec_uniandes_edu_co/Documents/Material_Proyecto_Final_I/Mockups/HU01WEB_Crear%20Producto.drawio.png?csf=1&web=1&e=oRYRHR]]|
+| **Mockups** | [[https://user-images.githubusercontent.com/78892041/218346028-a3e4d5a8-6e3a-4fee-bbdc-1a740ead4b37.png]]|
+
+
 
 | **Autor**| Mauricio Corredor |
