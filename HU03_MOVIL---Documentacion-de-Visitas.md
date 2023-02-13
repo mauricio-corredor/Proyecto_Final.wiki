@@ -10,5 +10,5 @@
 | | * La información de las visitas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * La documentación de las visitas debe poder cargar imágenes referentes a los clientes |
 | | * Cada visita debe poder identificarse con un identificador seguro y único |
-| **Mockups **|![Diagrams-MOCK_HUM03](https://user-images.githubusercontent.com/78182716/218349338-dc99806c-e5cb-49c8-afb9-31746713f8a1.png)|
+| **Mockups **|![Diagrams-MOCK_HUM03](https://user-images.githubusercontent.com/78182716/218349469-3eb06c3c-2694-4dae-b571-b3d903af9a0f.png) |
 | **Autor **| D.Moreno |
