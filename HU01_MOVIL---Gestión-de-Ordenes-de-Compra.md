@@ -2,6 +2,7 @@
 | Identificador | HU01_MOVIL |
 |---------------|-------|
 | **Nombre** | Gestión de Ordenes de Compra|
+|**Prioridad**|7|
 | **Descripción** | Como Vendedor quiero generar ordenes de compra de un cliente específico para suplir los productos que el cliente requiera. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente, de la aplicación móvil |
 | | * El formulario de creación o modificación de ordenes de compra solo debe poder verse por el vendedor.|
