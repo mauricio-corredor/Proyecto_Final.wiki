@@ -2,6 +2,7 @@
 | Identificador | HU02_MOVIL |
 |---------------|-------|
 | **Nombre** | Consulta de Productos en Bodega|
+|**Prioridad**|6|
 | **Descripción** | Como Vendedor quiero consultar la disponibilidad de productos en una bodega determinada o saber en que bodega existe un producto para poder elaborar eficientemente las ordenes de compra de los clientes. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente, de la aplicación móvil |
 | | * El vendedor debe poder consultar el producto por su identificador, nombre o tipo.|
