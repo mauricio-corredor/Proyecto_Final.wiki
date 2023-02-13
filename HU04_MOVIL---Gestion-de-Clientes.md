@@ -2,7 +2,7 @@
 | Identificador | HU04_MOVIL |
 |---------------|-------|
 | **Nombre** | Gestión de Clientes (Tiendas)|
-| **Descripción** | Como Vendedor deseo consultar los clientes que tengo asignados para conocer el historial de productos que ha comprado y poder sugerir las cantidades apropiadas de cada producto. |
+| **Descripción** | Como Vendedor deseo consultar únicamente los clientes que tengo asignados para acceder a su historial y crear ordenes de compra y así evitar acceder a clientes no asignados o que otros vendedores accedan a los que tengo asignados. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente y autorizado para visualizar la información de clientes  |
 | | * La aplicación debe permitir listar los clientes que tiene asignados.|
 | | * La lista debe mostrarse en un espacio independiente. |
