@@ -1,4 +1,6 @@
 
+![Crear Producto drawio]()
+
 | Identificador | HU01_WEB |
 |---------------|-------|
 | **Nombre**| **Gestión de Producto** |
@@ -11,6 +13,6 @@
 | | * Cada producto debe tener un Identificador Único Seguro|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
 
-| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+| **Mockups **|[[https://user-images.githubusercontent.com/78892041/218345172-7dc20bb8-489c-4a19-9fc0-5a71bc66e0e7.png]]|
 
 | **Autor **| Mauricio Corredor |
