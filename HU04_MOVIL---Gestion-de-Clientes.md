@@ -2,6 +2,7 @@
 | Identificador | HU04_MOVIL |
 |---------------|-------|
 | **Nombre** | Gestión de Clientes (Tiendas)|
+|**Prioridad**|12|
 | **Descripción** | Como Vendedor Deseo consultar el historial de compra de un cliente que tengo asignado Para poder sugerirle que productos y cantidades son apropiadas para generar una orden de compra. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente y autorizado para visualizar la información de clientes  |
 | | * La aplicación debe permitir listar los clientes que tiene asignados.|
