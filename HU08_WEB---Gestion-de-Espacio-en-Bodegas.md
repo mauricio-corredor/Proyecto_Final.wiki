@@ -9,9 +9,5 @@
 | | * La aplicacion debe presentar el espacio libre en cada de una de las bodegas en un formato tabular.|
 | | * Dentro de la lista de bodegas con el espacio que corresponde a cada una, se debe listar el valor de espacio disponible de cada bodega y el valor de la suma total de espacio libre de todas las bodegas |
 | | * Al seleccionar una bodega en especial, se mostrará el detalle del espacio libre de la bodega seleccionada|
-
-
-
-| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
-
+| **Mockups**|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
 | **Autor **| Mauricio Corredor |
