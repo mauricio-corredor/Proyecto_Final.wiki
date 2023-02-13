@@ -1,3 +1,4 @@
+
 | Identificador | HU03_WEB|
 |---------------|-------|
 | **Nombre**| **Gestión de Pedidos** |
@@ -11,6 +12,6 @@
 | | * La aprobación del pedido debe pedir confirmación para poder ejecutarse |
 
 
-| **Mockups **|[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+| **Mockups **|[[https://user-images.githubusercontent.com/78892041/218347668-f45f5d61-72f3-42d0-83ee-c446282fe030.png]]|
 
 | **Autor **| Mauricio Corredor |
