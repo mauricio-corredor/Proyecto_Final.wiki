@@ -9,7 +9,5 @@
 | | * La información de los clientes asignados al vendedor debe ser desplegados en la aplicación en forma tabular |
 | | * Al seleccionar un cliente especifico de la lista de clientes asignados, se debe mostrar el detalle del cliente seleccionado  |
 | | * El detalle de los clientes deberá ser tabular con todos la información de todos los atributos registrados del cliente |
-
-| **Mockups **||
-
-| **Autor **| Mauricio Corredor |
+| **Mockups**|![Diagrams-MOCK_HUM05](https://user-images.githubusercontent.com/78182716/218351156-018c3d39-2e01-4df3-befb-232331149c06.png)|
+| **Autor**| D.Moreno |
