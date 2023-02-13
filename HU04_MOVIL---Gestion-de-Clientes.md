@@ -10,5 +10,5 @@
 | | * El detalle de los clientes debe poderse ver al seleccionar un cliente en particular |
 | | * En el detalle de los clientes se debe desplegar el historial de las ordenes de compra del cliente |
 | | * El listado de las ordenes de los clientes, debe permitir desplegar la información de los productos relacionados con las ordenes de los clientes |
-| **Mockups **|![Diagrams-MOCK_HUM04](https://user-images.githubusercontent.com/78182716/218350450-34a5c775-ec7d-47e8-88de-c2b3657fff82.png)|
-| **Autor **| D.Moreno |
+| **Mockups**|![Diagrams-MOCK_HUM04](https://user-images.githubusercontent.com/78182716/218350450-34a5c775-ec7d-47e8-88de-c2b3657fff82.png)|
+| **Autor**| D.Moreno |
