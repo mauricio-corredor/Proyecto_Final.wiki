@@ -17,7 +17,7 @@
 
 * [Hoja de trabajo escenarios de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 
-* [HU_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Alcance)
+* [HU_WEB]()
     * [HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)
     * [HU02_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_WEB---Gestion-de-Inventarios)
     * [HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_WEB---Gestion-de-Pedidos)
@@ -27,7 +27,7 @@
     * [HU07_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU07_WEB---Gestion-de-Productos)
     * [HU08_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU08_WEB---Gestion-de-Espacio-en-Bodegas)
     * [HU09_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU09_WEB---Capacidad-de-Almacenamieno-de-un-Producto-en-una-Bodega)
-* [HU_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-y-escenarios-de-arquitectura)
+* [HU_MOVIL]()
     * [HU01_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_MOVIL---Gesti%C3%B3n-de-Ordenes-de-Compra)
     * [HU02_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_MOVIL---Consulta-de-Productos-en-Bodega)
     * [HU03_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_MOVIL---Documentacion-de-Visitas)
