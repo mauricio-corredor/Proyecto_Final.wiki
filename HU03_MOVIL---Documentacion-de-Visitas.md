@@ -2,6 +2,7 @@
 | Identificador | HU03_MOVIL |
 |---------------|-------|
 | **Nombre** | Documentar Visitas|
+|**Prioridad**|13|
 | **Descripción** | Como Vendedor quiero documentar el resultado de la visita a los clientes para que la información generado pueda ser usada por la subgerencia de ventas para optimización del proceso de ventas. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente y que tenga permisos para acceder |
 | | * El formulario de creación o modificación de documentación de visitas solo debe poder verse por el vendedor.|
