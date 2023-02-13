@@ -10,5 +10,5 @@
 | | * La información de los pedidos debe desplegarse en una pagina de la aplicación web en formato de tabla.|
 | | * La aprobación se realizara con un botón de confirmar al finalizar cada linea de la tabla.  |
 | | * La aprobación del pedido debe pedir confirmación para poder ejecutarse |
-| **Mockups**|[[https://user-images.githubusercontent.com/78892041/218347668-f45f5d61-72f3-42d0-83ee-c446282fe030.png]]|
+| **Mockups**|[[https://user-images.githubusercontent.com/78892041/218356800-a2610097-b35b-4c92-bb48-692cadbf2743.png]]|
 | **Autor**| Mauricio Corredor |
