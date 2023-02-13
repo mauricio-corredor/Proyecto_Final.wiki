@@ -1,5 +1,5 @@
 
-| Identificador | HU05_MOVIL |
+| Identificador | HU06_MOVIL |
 |---------------|-------|
 | **Nombre** | Gestión de visita del cliente|
 | **Prioridad** | 12 |
