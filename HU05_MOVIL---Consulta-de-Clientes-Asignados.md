@@ -1,5 +1,5 @@
 
-| Identificador | HU06_MOVIL |
+| Identificador | HU05_MOVIL |
 |---------------|-------|
 | **Nombre** | Consulta de Clientes Asignados|
 | **Prioridad** | 14 |
