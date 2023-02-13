@@ -12,7 +12,6 @@
 | | * La creación o modificación de un producto debe persistirse haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada producto debe tener un Identificador Único Seguro|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
+| **Mockups**| [[https://user-images.githubusercontent.com/78892041/218345172-7dc20bb8-489c-4a19-9fc0-5a71bc66e0e7.png]]|
 
-| **Mockups **|[[https://user-images.githubusercontent.com/78892041/218345172-7dc20bb8-489c-4a19-9fc0-5a71bc66e0e7.png]]|
-
-| **Autor **| Mauricio Corredor |
+| **Autor**| Mauricio Corredor |
