@@ -9,7 +9,5 @@
 | | * La ubicación de cada producto debe mostrarse en un diagrama de la bodega |
 | | * Las bodegas deben poder seleccionarse de un listado de bodegas|
 | | * La ubicación de los productos deben tener un identificador de ubicación basado en estándares internacionales. |
-
-
-| Mockups |[[https://user-images.githubusercontent.com/78892041/218349581-90f2932d-84cb-4cc8-9dab-5bfe4102abb1.png]]|
-| Autor | Mauricio Corredor |
+| **Mockups** |[[https://user-images.githubusercontent.com/78892041/218349581-90f2932d-84cb-4cc8-9dab-5bfe4102abb1.png]]|
+| **Autor** | Mauricio Corredor |
