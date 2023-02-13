@@ -10,7 +10,7 @@
 * [Documento de Alcance](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Alcance)
 * [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-y-escenarios-de-arquitectura)
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
-* [Visión de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-Arquitectura)
+* [Visión de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Vision-de-arquitectura)
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-2)
 
 **[03. Semana 3]()**
