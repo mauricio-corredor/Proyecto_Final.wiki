@@ -10,5 +10,5 @@
 | | * El detalle de las ordenes de compra debe desplegarse cuando se seleccione una orden en particular|
 | | * El detalle de la orden debe listarse en una lista de información con todos los campos requeridos para la orden. |
 | | * El detalle de la orden debe mostrar el total de productos de la orden y el total del valor de la orden para el cliente y para el negocio. |
-|**Mockups** |[[https://github.com/mauricio-corredor/HUs-web/blob/main/HU004.png]]|
+|**Mockups** |[[https://user-images.githubusercontent.com/78892041/218354433-d1b77fa9-4537-4aea-abd9-b219204ca8ba.png]]|
 | **Autor** | Mauricio Corredor |
