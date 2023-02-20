@@ -43,7 +43,7 @@
 
 * Hoja de trabajo modelos de arquitectura
 
-  * Documento de arquitectura (avance 1)
+  * [Documento de arquitectura (avance 1)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-arquitectura-(S4))
   * [Diseño detallado de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Diseño-detallado-de-arquitectura)
   * [Experimento de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura)
 
