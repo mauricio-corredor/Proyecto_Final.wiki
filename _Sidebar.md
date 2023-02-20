@@ -47,7 +47,7 @@
   * Diseño detallado de arquitectura
   * [Experimento de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura)
 
-* Documento de estrategia de pruebas
+* [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-estrategia-de-pruebas-(s4))
 * Video explicativo entrega
 
 **[05. Semana 5]()**
