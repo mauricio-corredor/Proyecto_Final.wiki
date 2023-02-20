@@ -41,6 +41,15 @@
 
 **[04. Semana 4]()**
 
+* Hoja de trabajo modelos de arquitectura
+
+  * Documento de arquitectura (avance 1)
+  * Diseño detallado de arquitectura
+  * Experimento de arquitectura
+
+* Documento de estrategia de pruebas
+* Video explicativo entrega
+
 **[05. Semana 5]()**
 
 **[06. Semana 6]()**
