@@ -45,7 +45,7 @@
 
   * Documento de arquitectura (avance 1)
   * Diseño detallado de arquitectura
-  * Experimento de arquitectura
+  * [Experimento de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura)
 
 * Documento de estrategia de pruebas
 * Video explicativo entrega
