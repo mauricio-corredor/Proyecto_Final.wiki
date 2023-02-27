@@ -55,7 +55,7 @@
 
   * [Documento de arquitectura detallado]()
   * [Experimento de arquitectura final](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura-final)
-  * [Estrategia de pruebas]()
+  * [Estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-estrategia-de-pruebas-(s5))
 
 **[06. Semana 6]()**
 
