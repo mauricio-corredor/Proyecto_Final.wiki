@@ -53,6 +53,10 @@
 
 **[05. Semana 5]()**
 
+  * [Documento de arquitectura detallado]()
+  * [Experimento de arquitectura final]()
+  * [Estrategia de pruebas]()
+
 **[06. Semana 6]()**
 
 **[07. Semana 7]()**
