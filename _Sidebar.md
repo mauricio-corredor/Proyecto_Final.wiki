@@ -60,9 +60,9 @@
 **[06. Semana 6]()**
 
   * [Avance ejecución experimento]()
-  * [Avance prototipos]()
+  * Avance prototipos
     * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
-    * [Prototipo móvil]()
+    * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Móvil)
   * [Documento de arquitectura detallazo s6]()
  
 
