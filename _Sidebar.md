@@ -59,6 +59,11 @@
 
 **[06. Semana 6]()**
 
+  * [Avance ejecución experimento]()
+  * [Avance prototipos]()
+  * [Documento de arquitectura detallazo s6]()
+ 
+
 **[07. Semana 7]()**
 
 **[08. Semana 8]()**
