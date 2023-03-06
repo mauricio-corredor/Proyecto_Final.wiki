@@ -1,6 +1,6 @@
 ## Prototipo Móvil
 
-A continuación se presenta el prototipo de la versión móvil que relaciona las funcionalidades siguientes y que han sido referenciadas en la tabla 3 del documento de arquitectura que puede ser consultar aquí.
+A continuación se presenta el prototipo de la versión móvil que relaciona las funcionalidades siguientes y que han sido referenciadas en la tabla 3 del documento de arquitectura que puede ser [consultado aquí]().
 
 * Autenticacion
 * Consulta de inventario
