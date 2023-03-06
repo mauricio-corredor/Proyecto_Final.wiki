@@ -7,15 +7,12 @@ A continuación se presenta el prototipo de la versión web que relaciona las fu
 * Consulta de ordenes, y,
 * Consulta de productos
 
-El prototipo navegable fue realizado en Figma y puede ser accedido en el [siguiente link]().
-
-### Vista de login (autenticación)
-
-
-### Vista de consulta de inventario
-
- 
-### Vista de creación de orden de compra
-
+El prototipo navegable fue realizado en Figma y puede ser accedido en el [siguiente link](https://www.figma.com/proto/YL50qMJptC7WveL0PiXwwF/Proyecto-CPP?page-id=0%3A1&node-id=49%3A53&viewport=2333%2C265%2C0.13&scaling=min-zoom&starting-point-node-id=49%3A53)
+).
 
 ### Vista de consulta de productos
+<img width="1151" alt="image" src="https://user-images.githubusercontent.com/78182716/223022632-f9da1a0f-d40e-4e1e-8184-d8639faac663.png">
+
+### Vista de creación de producto
+<img width="1127" alt="image" src="https://user-images.githubusercontent.com/78182716/223022708-4e421252-b6fb-4ace-a522-2912757852e5.png">
+
