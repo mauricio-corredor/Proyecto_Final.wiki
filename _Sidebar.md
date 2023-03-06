@@ -61,7 +61,7 @@
 
   * [Avance ejecución experimento]()
   * [Avance prototipos]()
-    * [Prototipo web]()
+    * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil]()
   * [Documento de arquitectura detallazo s6]()
  
