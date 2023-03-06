@@ -63,7 +63,7 @@
   * Avance prototipos
     * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Móvil)
-  * [Documento de arquitectura detallazo s6]()
+  * [Documento de arquitectura detallado s6]()
  
 
 **[07. Semana 7]()**
