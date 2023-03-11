@@ -51,7 +51,7 @@
  
  * Version final del prototipo
     * Prototipo web
-    * Prototipo móvil
+    * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final)
   * Resultados finales de experimentación
     * Evidencias de experimentación
     * Análisis de resultados
