@@ -14,11 +14,8 @@
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-2)
 
 **[03. Semana 3]()**
-
 * [Hoja de trabajo escenarios de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Hoja-de-trabajo-escenarios-de-calidad)
-
 * [Historias de usuario alto nivel](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-usuario-alto-nivel)
-
 * [HU_Arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-arquitectura)
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Estrategia-de-Pruebas)
 * [Frameworks y ambientes](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Frameworks-y-ambientes)
@@ -27,12 +24,10 @@
 **[04. Semana 4]()**
 
 * Hoja de trabajo modelos de arquitectura
-
   * [Documento de arquitectura (avance 1)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-arquitectura-(S4))
   * [Diagrama de información (preliminar)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Diagrama-de-información-(preliminar))
   * [Diseño detallado de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Diseño-detallado-de-arquitectura)
   * [Experimento de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura)
-
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-estrategia-de-pruebas-(s4))
 * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-4)
 
@@ -50,7 +45,7 @@
     * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Móvil)
   * [Documento de arquitectura detallado s6](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-arquitectura-s6)
- 
+ * [Video explicativo entrega]() 
 
 **[07. Semana 7]()**
 
