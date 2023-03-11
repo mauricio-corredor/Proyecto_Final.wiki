@@ -37,5 +37,11 @@ Se accede a ella desde el "Home" desde el icono de "piñones", permite al usuari
 
 ![image](https://user-images.githubusercontent.com/78182716/224516099-bdc2b52d-5ea4-41da-8ea7-491755e873ff.png)
 
+## 5. Autenticación
+Funcionalidad básica de autenticación, no genera actividades de validación de credenciales y es solo local su campo de acción, su uso principal es para establecer un punto de partida y con usuarios precargados poder dar la experiencia de localización e internacionalización de la aplicación.
 
+<img width="328" alt="image" src="https://user-images.githubusercontent.com/78182716/224516226-c6d6b1d3-4a44-4948-b87e-381553c8ed06.png">
+
+
+  
 
