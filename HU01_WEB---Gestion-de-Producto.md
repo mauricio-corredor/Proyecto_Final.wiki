@@ -1,8 +1,4 @@
 
-![HU01WEB_Crear Producto_1](https://user-images.githubusercontent.com/78892041/218356219-ee904a9d-382b-44cd-92d3-59d19056c4b0.png)
-
-![Crear Producto drawio]()
-
 | Identificador | HU01_WEB |
 |---------------|-------|
 | **Nombre**| **Gestión de Producto** |
