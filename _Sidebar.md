@@ -62,3 +62,10 @@
  * Video explicativo entrega
 
 **[08. Semana 8]()**
+ 
+ * Documento final de arquitectura (ver.s8)
+ * Detalle historias de usuario sprint 1 (final)
+ * Version final del prototipo
+ * Presentación prototipos web y móvil final
+ * Documento lecciones aprendidas Proyecto I
+ * Video explicativo entrega
