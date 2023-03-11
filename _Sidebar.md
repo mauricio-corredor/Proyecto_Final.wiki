@@ -17,7 +17,7 @@
 
 * [Hoja de trabajo escenarios de calidad](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 
-* [Historias de usuario web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-usuario)
+* [Historias de usuario alto nivel](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-usuario-alto-nivel)
 
 * [HU_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-HUs-y-priorizacion)
     * [HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)
