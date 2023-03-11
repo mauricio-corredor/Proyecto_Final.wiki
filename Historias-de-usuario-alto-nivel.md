@@ -4,10 +4,10 @@
 |---|---|---|---|---|
 |1|[HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_WEB---Gestion-de-Producto)|Gestión de Producto|Como Gerente de compras quiero gestionar productos que maneja la compañía a través de una aplicación web para poder definir aspectos de cada uno y poder hacer pedidos y vender dichos productos.|1|
 |2|[HU02_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_WEB---Gestion-de-Inventarios)|Gestión de Inventarios|Como subgerente de logística quiero poder acceder al inventario general de las bodegas para obtener información relevante como cantidad por bodega total y por bodega de los productos .|4|
-|3|||||
-|4|||||
-|5|||||
-|6|||||
-|7|||||
-|8|||||
-|9|||||
+|3|[HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_WEB---Gestion-de-Pedidos)|Gestión de Pedidos|Como Gerente de compras quiero poder visualizar los pedidos realizado por los vendedores para analizarlos y aprobarlos de ser el caso.|9|
+|4|[HU04_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_WEB---Gestion-de-Bodegas)|Gestión de Bodegas|Como subgerente de logística quiero poder agregar nuevas bodegas al sistema para poder ampliar la planta de almacenamiento y por ende la capacidad de almacenado de productos para la compañía.|2|
+|5|[HU05_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_WEB---Localización-de-productos-en-las-bodegas)|Localización de productos en las bodegas|Como Subgerente logístico quiero identificar la localización física de un producto en especifico en las bodegas, basado en sus atributos para gestionar eficientemente el inventario de la compañía.|5|
+|6|[HU06_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU06_WEB---Gestion-de-Ordenes-de-Compra)|Gestión de Ordenes de Compra|Como Gerente de Ventas quiero poder visualizar las órdenes de compra por vendedor para poder analizar sus rendimientos y poder el proceso de ventas.|8|
+|7|[HU07_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU07_WEB---Gestion-de-Productos)|Gestión de Productos|Como Gerente de compras quiero buscar productos por sus atributos a través de una aplicación web para poder contactar al proveedor o fabricante para su respectiva compra o gestión.|3|
+|8|[HU08_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU08_WEB---Gestion-de-Espacio-en-Bodegas)|Gestión de Espacio en Bodegas|Como Gerente de Ventas quiero poder consultar el espacio disponible de almacenamiento en una bodega en especifico para poder analizar que productos pueden ser almacenados allí y generar las respectivas sugerencias de compra.|10|
+|9|[HU09_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU09_WEB---Capacidad-de-Almacenamieno-de-un-Producto-en-una-Bodega)|Capacidad de Almacenamiento de un Producto en una Bodega|Como Gerente de Ventas quiero poder consultar de manera automática la capacidad de almacenamiento de un producto especifico sobre una bodega en particular basado en su espacio disponible para poder verificar la capacidad de almacenamiento y generar sugerencia de compra.|11|
