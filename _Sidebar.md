@@ -58,7 +58,7 @@
  * Documento de arquitectura (ver.S7)
  * Plan de trabajo Proyecto final II
    * Plan de trabajo inicial sprints 1 al 3
-   * Detalle de historias de usuario sprint 1
+   * Detalle historias de usuario sprint 1
  * Video explicativo entrega
 
 **[08. Semana 8]()**
