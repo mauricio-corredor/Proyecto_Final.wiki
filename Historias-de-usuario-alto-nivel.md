@@ -11,3 +11,14 @@
 |7|[HU07_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU07_WEB---Gestion-de-Productos)|Gestión de Productos|Como Gerente de compras quiero buscar productos por sus atributos a través de una aplicación web para poder contactar al proveedor o fabricante para su respectiva compra o gestión.|3|
 |8|[HU08_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU08_WEB---Gestion-de-Espacio-en-Bodegas)|Gestión de Espacio en Bodegas|Como Gerente de Ventas quiero poder consultar el espacio disponible de almacenamiento en una bodega en especifico para poder analizar que productos pueden ser almacenados allí y generar las respectivas sugerencias de compra.|10|
 |9|[HU09_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU09_WEB---Capacidad-de-Almacenamieno-de-un-Producto-en-una-Bodega)|Capacidad de Almacenamiento de un Producto en una Bodega|Como Gerente de Ventas quiero poder consultar de manera automática la capacidad de almacenamiento de un producto especifico sobre una bodega en particular basado en su espacio disponible para poder verificar la capacidad de almacenamiento y generar sugerencia de compra.|11|
+
+## Historias de usuario aplicación móvil
+
+
+|#|Identificador HU|Nombre HU|Descripción|Prioridad|
+|---|---|---|---|---|
+|1|[HU01_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU01_MOVIL---Gestión-de-Ordenes-de-Compra)|Gestión de Ordenes de Compra|Como Vendedor quiero generar ordenes de compra de un cliente específico para suplir los productos que el cliente requiera.|7|
+|2|[HU02_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU02_MOVIL---Consulta-de-Productos-en-Bodega)|Consulta de Productos en Bodega|Como Vendedor quiero consultar la disponibilidad de productos en una bodega determinada o saber en que bodega existe un producto para poder elaborar eficientemente las ordenes de compra de los clientes.|6|
+|3|[HU03_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU03_MOVIL---Documentacion-de-Visitas)|Documentar Visitas|Como Vendedor quiero documentar el resultado de la visita a los clientes para que la información generado pueda ser usada por la subgerencia de ventas para optimización del proceso de ventas.|13|
+|4|[HU04_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU04_MOVIL---Gestion-de-Clientes)|Gestión de Clientes (Tiendas)|Como Vendedor Deseo consultar el historial de compra de un cliente que tengo asignado Para poder sugerirle que productos y cantidades son apropiadas para generar una orden de compra.|12|
+|5|[HU05_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU05_MOVIL---Consulta-de-Clientes-Asignados)|Consulta de Clientes Asignados|Como Vendedor deseo consultar únicamente los clientes que tengo asignados para acceder a su historial y crear ordenes de compra y así evitar acceder a clientes no asignados o que otros vendedores accedan a los que tengo asignados|14|
