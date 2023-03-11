@@ -34,7 +34,7 @@
   * [Experimento de arquitectura](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Experimento-de-arquitectura)
 
 * [Documento de estrategia de pruebas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-estrategia-de-pruebas-(s4))
-* Video explicativo entrega
+* [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-4)
 
 **[05. Semana 5]()**
 
