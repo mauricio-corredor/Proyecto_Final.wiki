@@ -45,8 +45,20 @@
     * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Móvil)
   * [Documento de arquitectura detallado s6](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-arquitectura-s6)
- * [Video explicativo entrega]() 
+ * [Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Video-explicativo-entrega-semana-6) 
 
 **[07. Semana 7]()**
+ 
+ * Version final del prototipo
+    * Prototipo web
+    * Prototipo móvil
+  * Resultados finales de experimentación
+    * Evidencias de experimentación
+    * Análisis de resultados
+ * Documento de arquitectura (ver.S7)
+ * Plan de trabajo Proyecto final II
+   * Plan de trabajo inicial sprints 1 al 3
+   * Detalle de historias de usuario sprint 1
+ * Video explicativo entrega
 
 **[08. Semana 8]()**
