@@ -14,5 +14,5 @@
 || * la orden debe poder permitir al usuario su cancelación, lo cual causa que la orden sea eliminada junto con los productos en ella.|
 || * La orden debe poder permitir al usuario su creación, dicha acción enviada una petición de creación al backend y como respuesta de este se debe conformar su creación.|
 | | * Cada orden de compra debe poder identificarse con un identificador seguro y único |
-|**Mockups**|<img width="325" alt="image" src="https://user-images.githubusercontent.com/78182716/224575888-8bf1dd4a-689b-4fcf-8b34-ac7653b546bf.png">|
+|**Mockups**|<img width="608" alt="image" src="https://user-images.githubusercontent.com/78182716/224576691-5179439c-7daa-4dac-b9ad-61172c9bcdd0.png">|
 |**Autor**|D.Moreno|
