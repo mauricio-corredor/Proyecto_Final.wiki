@@ -1,3 +1,5 @@
+A continuación se relacionan las HUs para las dos aplicaciones, web y móvil, que componen el sistema, se han detallado los criterios de aceptación, puntos de historia y su asignación en cada uno de los 3 sprints dimensionados para el desarrollo.
+
 ## Historias de usuario aplicación web
 
 |#|Identificador HU|Nombre HU|Descripción|Prioridad|PHU|Sprint|Responsable|
