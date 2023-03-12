@@ -11,3 +11,4 @@
 | | * La información de las bodegas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada bodega debe poder identificarse con un identificador seguro y unico |
 | **Mockups**|[[https://user-images.githubusercontent.com/78892041/218348940-9ba8ae14-7642-45a5-80b1-5460065acfb8.png]]|
+|Autor|m.corredor|
