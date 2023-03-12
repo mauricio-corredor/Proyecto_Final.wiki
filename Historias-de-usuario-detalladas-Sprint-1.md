@@ -6,7 +6,7 @@
 |2|---|---|---|---|---|---|---|
 |3|---|---|---|---|---|---|---|
 |...|---|---|---|---|---|---|---|
-|TOTAL|||||xxx|||
+|**TOTAL**|||||**xxx**|||
 
 ## Historias de usuario aplicación móvil
 
@@ -18,4 +18,4 @@
 |3|HU03-MOVIL|Consulta de ordenes de compra|**Como** Vendedor **Quiero** poder consultar el estado de las ordenes de compra que he generado sobre el sistema **Para** poder determinar analizar el estado del proceso de cada una de ellas y usar dicha información para actualizar cualquier información al cliente.|4|7|3|d.moreno|
 |4|HU04-MOVIL|Configuración de idioma y localización|**Como** Vendedor **Quiero** poder establecer para mi usuario en la aplicación el idioma predeterminado y la localización **Para** que la interfaz sea ajustada según mis necesidades.|5|6|3|d.moreno|
 |5|HU05-MOVIL|Consumidor API backend|**Como** Desarrollador del sistema **Quiero** poder consumir el API del backend mediante el cual se accede a los datos de productos y ordenes de compra **Para** poder tener acceso a los datos del sistema y poder ofrecerlos a los servicios locales de la aplicación. |1|9|1|d.moreno|
-|TOTAL|||||40|||
+|**TOTAL**|||||**40**|||
