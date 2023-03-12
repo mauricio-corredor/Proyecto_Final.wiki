@@ -1,3 +1,5 @@
+| Identificador | HU03_WEB |
+|---------------|-------|
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * La información referente a los pedidos solo debe poder verse por el gerente de compras.|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
