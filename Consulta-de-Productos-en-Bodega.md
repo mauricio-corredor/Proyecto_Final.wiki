@@ -11,5 +11,6 @@
 || * Desde la pantalla, se debe poder agregar a la orden de compra activa una cantidad que se define mediante un formulario que es mostrado al usuario.|
 || * Una vez agregado a la orden un producto se retornará al usuario al listado de productos.|
 || * Desde la pantalla de búsqueda de productos se debe poder ir directamente a Home, Orden de compra y Consulta Orden Compra.|
+|| * Si se cancela la adición de un producto a la orden activa, se debe retornar al listado y no causar ningúna acción sobre la orden de compra.|
 |**Mockups**|<img width="607" alt="image" src="https://user-images.githubusercontent.com/78182716/224576290-e56d152a-167f-4af8-a729-c36f5dd49e4d.png">|
 |**Autor**|D.Moreno|
