@@ -2,7 +2,7 @@
 | Identificador | HU06_WEB |
 |---------------|-------|
 | **Nombre** | Gestión de Ordenes de Compra |
-| **Prioridad**| 8 |
+| **Prioridad**| 6 |
 | **Descripción** | Como Gerente de Ventas quiero poder visualizar las órdenes de compra por vendedor para poder analizar sus rendimientos y poder el proceso de ventas. |
 | **Criterios de aceptación** | * Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente. |
 | | * La información de ordenes de compra solo debe poder verse por el subgerente de ventas. |
