@@ -2,7 +2,7 @@
 
 |#|Identificador HU|Nombre HU|Descripción|Prioridad|PHU|Sprint|Responsable|
 |---|---|---|---|---|---|---|---|
-|1|[HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gestión-de-Producto)|Gestión de Producto|**Como** Gerente de compras **Quiero** gestionar productos que maneja la compañía a través de una aplicación web **Para** poder definir aspectos de cada uno y poder hacer pedidos y vender dichos productos.|1|---|1|---|
+|1|[HU01_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gestión-de-Producto)|Gestión de Producto|**Como** Gerente de compras **Quiero** gestionar productos que maneja la compañía a través de una aplicación web **Para** poder definir aspectos de cada uno y poder hacer pedidos y vender dichos productos.|1|7|1|---|
 |2|[HU02_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gestión-de-Inventarios)|Gestión de Inventarios|**Como** subgerente de logística **Quiero** poder acceder al inventario general de las bodegas **Para** obtener información relevante como cantidad por bodega total y por bodega de los productos .|4|2|---|---|
 |3|[HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gestión-de-Pedidos)|Gestión de Pedidos|**Como** Gerente de compras **Quiero** poder visualizar los pedidos realizado por los vendedores **Para** analizarlos y aprobarlos de ser el caso.|9|---|3|---|
 |4|[HU04_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gestión-de-Bodegas)|Gestión de Bodegas|**Como** subgerente de logística **Quiero** poder agregar nuevas bodegas al sistema **Para** poder ampliar la planta de almacenamiento y por ende la capacidad de almacenado de productos para la compañía.|2|---|1|---|
