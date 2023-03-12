@@ -5,11 +5,11 @@
 |**Prioridad**|4|
 | **Descripción** | **Como** Vendedor **Quiero** poder consultar el estado de las ordenes de compra que he generado sobre el sistema **Para** poder determinar analizar el estado del proceso de cada una de ellas y usar dicha información para actualizar cualquier información al cliente. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente, de la aplicación móvil |
-| | * El formulario de creación o modificación de ordenes de compra solo debe poder verse por el vendedor.|
-| | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de las ordenes de compra|
-| | * Para crear una orden, debe requerir una confirmación de creación de la orden .|
-| | * La información de las ordenes creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional |
-| | * Cada orden de compra debe poder identificarse con un identificador seguro y único |
-| | * Al crear la orden, se debe desplegar en la aplicación la información referente a la orden en cuanto a productos de la orden, el valor total para el cliente y el volumen que requiere dicha orden |
-|**Mockups**||
+| | * La interfaz debe permitir al usuario listar las ordenes creadas por el únicamente.|
+| | * El listado de ordenes debe mostrar el ID, Cliente y el estado de cada orden.|
+| | * Se debe permitir hacer la búsqueda de una orden por el ID de la misma.|
+| | * El estado de cada orden debe diferenciarse por color, uno para los tres estados que son "En proceso", "procesada" y 'Cancelada".|
+| | * Si el listado es extenso se debe paginar los resultados indicando al usuario la cantidad de paginas.|
+| | * Desde la pantalla de ***Consultar ordenes*** de debe permitir el retorno a la pantalla Home, Orden y Consulta productos.|
+|**Mockups**|<img width="324" alt="image" src="https://user-images.githubusercontent.com/78182716/224577165-6f50634a-f6c4-4f88-925d-9703ba096623.png">|
 |**Autor**|D.Moreno|
