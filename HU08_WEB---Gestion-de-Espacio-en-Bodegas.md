@@ -2,7 +2,7 @@
 | Identificador | HU08_WEB |
 |---------------|-------|
 | **Nombre** | Gestión de Espacio en Bodegas|
-| **Prioridad** | 9 |
+| **Prioridad** | 8 |
 | **Descripción** | Como Gerente de Ventas quiero poder consultar el espacio disponible de almacenamiento en una bodega en especifico para poder analizar que productos pueden ser almacenados allí y generar las respectivas sugerencias de compra. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente con los privilegios que correspondan al perfil.  |
 | | * La aplicacion debe presentar el espacio libre en cada de una de las bodegas en un formato tabular.|
