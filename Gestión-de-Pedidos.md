@@ -1,0 +1,7 @@
+| **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
+| | * La información referente a los pedidos solo debe poder verse por el gerente de compras.|
+| | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
+| | * La información de los pedidos debe desplegarse en una pagina de la aplicación web en formato de tabla.|
+| | * La aprobación se realizara con un botón de confirmar al finalizar cada linea de la tabla.  |
+| | * La aprobación del pedido debe pedir confirmación para poder ejecutarse |
+| **Mockups**||
