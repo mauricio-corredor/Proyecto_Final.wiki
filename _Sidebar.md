@@ -57,7 +57,7 @@
     * Análisis de resultados
  * Documento de arquitectura (ver.S7)
  * Plan de trabajo Proyecto final II
-   * Plan de trabajo inicial sprints 1 al 3
+   * [Plan de trabajo inicial sprints 1 al 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3)
    * [Detalle historias de usuario sprint 1](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-usuario-detalladas-Sprint-1)
  * Video explicativo entrega
 
