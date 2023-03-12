@@ -11,3 +11,4 @@
 | | * Cada producto debe tener un Identificador Único Seguro|
 | | * El formulario debe mostrarse en un espacio independiente y dedicado para la gestión de los productos |
 | **Mockups** | [[https://user-images.githubusercontent.com/78892041/218356219-ee904a9d-382b-44cd-92d3-59d19056c4b0.png]]|
+|Autor|m.corredor|
