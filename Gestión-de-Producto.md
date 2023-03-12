@@ -1,3 +1,5 @@
+| Identificador | HU01_WEB |
+|---------------|-------|
 | **Criterios de aceptación** | * La información del producto debe contener campos que permitan describir el detalle de los productos, en cuanto a características físicas y clasificación del producto .|
 | | * La gestión sera a través de formularios web.  |
 | | * La creación o modificación de un producto debe confirmarse una vez se envíe el formulario de creación o modificación. |
