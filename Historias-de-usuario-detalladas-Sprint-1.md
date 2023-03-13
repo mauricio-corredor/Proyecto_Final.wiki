@@ -14,7 +14,7 @@ A continuación se relacionan las HUs para las dos aplicaciones, web y móvil, q
 |8|[HU08_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU08_WEB---Gestion-de-Espacio-en-Bodegas)|Gestión de Espacio en Bodegas|Como Gerente de Ventas quiero poder consultar el espacio disponible de almacenamiento en una bodega en especifico para poder analizar que productos pueden ser almacenados allí y generar las respectivas sugerencias de compra.|8|4|3|---|
 |9|[HU09_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU09_WEB---Capacidad-de-Almacenamieno-de-un-Producto-en-una-Bodega)|Capacidad de Almacenamiento de un Producto en una Bodega|Como Gerente de Ventas quiero poder consultar de manera automática la capacidad de almacenamiento de un producto especifico sobre una bodega en particular basado en su espacio disponible para poder verificar la capacidad de almacenamiento y generar sugerencia de compra.|9|4|3|---|
 |10|[HU10_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU10_WEB---Autenticacion)|Autenticacion|omo empleado de CPP quiero poder accesar a la aplicación con mi usuario para tener disponibilidad de los servicios del sistema propios de mi rol.|9|5|3|---|
-|**TOTAL**|||||**50**|||
+|**TOTAL**|||||**55**|||
 
 ## Historias de usuario aplicación móvil
 
