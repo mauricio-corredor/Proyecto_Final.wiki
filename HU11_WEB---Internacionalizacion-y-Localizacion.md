@@ -9,4 +9,5 @@
 | | * El código de país y código de idioma se mostrará en toda la aplicación|
 | | * Los idiomas disponibles serán español e inglés|
 | **Mockups**|![Localizacion-5](https://user-images.githubusercontent.com/78892041/224596181-542c8dbb-59b7-49b6-85e4-32bc3ce57a61.png)|
+| **Pruebas**|De acuerdo con el plan de pruebas, serán pruebas unitarias, pruebas de exploración, e2e|
 | **Autor**| m.corredor |
