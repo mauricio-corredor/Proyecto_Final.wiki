@@ -11,4 +11,5 @@
 | | * La información de las bodegas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada bodega debe poder identificarse con un identificador seguro y unico |
 | **Mockups**|![CrearBodega5](https://user-images.githubusercontent.com/78892041/224600749-87225703-a66a-4da0-a28e-3a59f8fe46c6.png)|
+| **Pruebas**|De acuerdo con el plan de pruebas, serán pruebas unitarias, pruebas de exploración, e2e|
 | **Autor**| Mauricio Corredor |
