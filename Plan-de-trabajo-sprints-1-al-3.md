@@ -1,7 +1,7 @@
 El plan de trabajo se ha establecido bajo los siguientes parámetros.
 
 1. Dimensionado para ser ejecutado en tres sprints, los dos primeros de dos (2) semanas y el tercero de tres (3) semanas.
-2. Los noventa y cinco (95) puntos de historia de usuario han sido distribuidos en los tres sprints, asignando un promedio aproximado de 13 puntos por semana.
+2. Los ochenta y ocho (88) puntos de historia de usuario han sido distribuidos en los tres sprints, asignando un promedio aproximado de 13 puntos por semana.
 3. Cada release, uno por cada sprint, tendrá un MPV que será entregado y probado mediante la aplicación de pruebas unitarias tal y como se ha establecido en la estrategia de pruebas del proyecto, esta actividad esta embebida en cada HU.
 4. De igual manera la infraestructura a desplegar en AWS se contempla a medida que se van ejecutando las HU por ende no existe una tarea especifica para esta actividad pero claramente esta contemplada dentro del estimado de PHU.
 5. Las labores de DevOps están definidas mediante el Pipeline de AWS y se incluyen de igual manera en las tareas especificas de las HU.
@@ -26,10 +26,9 @@ en la parte baja de la tabla se resume la cantidad de historias de usuario asign
 ||Creación de ordenes de compra|||[HU01_MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Creaci%C3%B3n-de-ordenes-de-compra) Como Vendedor Quiero poder generar ordenes de compra directamente sobre la aplicación para un cliente específico Para suplir los productos que el cliente requiera.|
 |**Infraestructura**|Consumidor API Backend|[HU05-MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Consumidor-API-backend) Como Desarrollador del sistema Quiero poder consumir el API del backend mediante el cual se accede a los datos de productos y ordenes de compra Para poder tener acceso a los datos del sistema y poder ofrecerlos a los servicios locales de la aplicación.|||
 |**Internacionalización y Localización**|Configuración de idioma y localización|||[HU04-MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Configuraci%C3%B3n-de-idioma-y-localizaci%C3%B3n) Como Vendedor Quiero poder establecer para mi usuario en la aplicación el idioma predeterminado y la localización Para que la interfaz sea ajustada según mis necesidades.|
-|**Gestión de pedidos**|Visualizar pedidos|||[HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gesti%C3%B3n-de-Pedidos) Como Gerente de compras Quiero poder visualizar los pedidos realizado por los vendedores Para analizarlos y aprobarlos de ser el caso.|
 |**Autenticación**|Autenticación||[HU10_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU10_WEB---Autenticacion) Como empleado de CPP quiero poder acceder a la aplicación con mi usuario para tener disponibilidad de los servicios del sistema propios de mi rol.||
 |**Internacionalización y Localización**|Configuración de idioma y localización||[HU11-WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU11_WEB---Internacionalizacion-y-Localizacion) Como Subgerente logístico de CPP quiero acceder a la aplicación con la información de mi país y en el formato que se maneja en mi país, incluyendo el lenguaje de mi escogencia español o inglés, para poder facilitar la lectura de la aplicación a personas que tengan inglés como primera lengua.||||
 |**TOTAL HUs**||**3**|**5**|**7**|
-|**TOTAL Puntos HU**||**23**|**24**|**46**|
+|**TOTAL Puntos HU**||**29**|**24**|**36**|
 
  *(version 1.0 - 12 marzo de 2023)*
