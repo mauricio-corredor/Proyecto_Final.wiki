@@ -13,7 +13,6 @@ A continuación se relacionan las HUs para las dos aplicaciones, web y móvil, q
 |9|[HU09_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU09_WEB---Capacidad-de-Almacenamieno-de-un-Producto-en-una-Bodega)|Capacidad de Almacenamiento de un Producto en una Bodega|Como Gerente de Ventas quiero poder consultar de manera automática la capacidad de almacenamiento de un producto especifico sobre una bodega en particular basado en su espacio disponible para poder verificar la capacidad de almacenamiento y generar sugerencia de compra.|9|4|3|---|
 |10|[HU10_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU10_WEB---Autenticacion)|Autenticacion|Como empleado de CPP quiero poder accesar a la aplicación con mi usuario para tener disponibilidad de los servicios del sistema propios de mi rol.|9|5|3|---|
 |11|[HU11_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU10_WEB---Localizacion)|Localización e Internacionalización|Como Subgerente logístico de CPP quiero acceder a la aplicación con la informacion de mi país y en el formato que se maneja en mi país, incluyendo el lenguaje de mi escogencia español o inglés, para poder facilitar la lectura de la aplicación a personas que tengan inglés como primera lengua.|9|5|3|---|
-
 |**TOTAL**|||||**48**|||
 
 ## Historias de usuario aplicación móvil
