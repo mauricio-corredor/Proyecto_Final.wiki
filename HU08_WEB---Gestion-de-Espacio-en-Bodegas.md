@@ -8,5 +8,5 @@
 | | * La aplicacion debe presentar el espacio libre en cada de una de las bodegas en un formato tabular.|
 | | * Dentro de la lista de bodegas con el espacio que corresponde a cada una, se debe listar el valor de espacio disponible de cada bodega y el valor de la suma total de espacio libre de todas las bodegas |
 | | * Al seleccionar una bodega en especial, se mostrará el detalle del espacio libre de la bodega seleccionada|
-| **Mockups**||
+| **Mockups**|![Espacio en Bodega4](https://user-images.githubusercontent.com/78892041/224601219-1017a372-146c-4eb0-96c6-1aae795e9a87.png)|
 | **Autor **| m.corredor |
