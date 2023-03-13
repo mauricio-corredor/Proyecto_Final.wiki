@@ -28,8 +28,8 @@ en la parte baja de la tabla se resume la cantidad de historias de usuario asign
 |**Internacionalización y Localización**|Configuración de idioma y localización|||[HU04-MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Configuraci%C3%B3n-de-idioma-y-localizaci%C3%B3n) Como Vendedor Quiero poder establecer para mi usuario en la aplicación el idioma predeterminado y la localización Para que la interfaz sea ajustada según mis necesidades.|
 |**Gestión de pedidos**|Visualizar pedidos|||[HU03_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Gesti%C3%B3n-de-Pedidos) Como Gerente de compras Quiero poder visualizar los pedidos realizado por los vendedores Para analizarlos y aprobarlos de ser el caso.|
 |**Autenticación**|Autenticación||[HU10_WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU10_WEB---Autenticacion) Como empleado de CPP quiero poder acceder a la aplicación con mi usuario para tener disponibilidad de los servicios del sistema propios de mi rol.||
-|**Internacionalización y Localización**||Configuración de idioma y localización||[HU11-WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU11_WEB---Internacionalizacion-y-Localizacion) Como Subgerente logístico de CPP quiero acceder a la aplicación con la información de mi país y en el formato que se maneja en mi país, incluyendo el lenguaje de mi escogencia español o inglés, para poder facilitar la lectura de la aplicación a personas que tengan inglés como primera lengua.|||
-|**TOTAL HUs**||**3**|**4**|**8**|
+|**Internacionalización y Localización**|Configuración de idioma y localización||[HU11-WEB](https://github.com/mauricio-corredor/Proyecto_Final/wiki/HU11_WEB---Internacionalizacion-y-Localizacion) Como Subgerente logístico de CPP quiero acceder a la aplicación con la información de mi país y en el formato que se maneja en mi país, incluyendo el lenguaje de mi escogencia español o inglés, para poder facilitar la lectura de la aplicación a personas que tengan inglés como primera lengua.||||
+|**TOTAL HUs**||**3**|**5**|**7**|
 |**TOTAL Puntos HU**||**23**|**24**|**46**|
 
  *(version 1.0 - 12 marzo de 2023)*
