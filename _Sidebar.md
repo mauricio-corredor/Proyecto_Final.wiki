@@ -53,8 +53,8 @@
     * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final)
   * Resultados finales de experimentación
-    * Evidencias de experimentación
-    * Análisis de resultados
+    * [Evidencias de experimentación](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Evidencias-de-experimentacion)
+    * [Análisis de resultados](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Evidencias-de-experimentacion)
  * [Documento de arquitectura (ver.S7)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Arquitectura-s7)
  * Plan de trabajo Proyecto final II
    * [Plan de trabajo inicial sprints 1 al 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3)
