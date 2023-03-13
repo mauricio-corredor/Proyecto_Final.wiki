@@ -7,5 +7,5 @@
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * En el modulo de bodegas, se debe generar la capacidad de almacenamiento de dicha bodega con respecto a un producto en particular|
 | | * El resultado del calculo de la capacidad de almacenar un producto en una bodega, debe arrojar un numero de productos que podrian ser almacenados en la bodega seleccionada |
-| **Mockups**||
+| **Mockups**|![Espacio en Bodega5](https://user-images.githubusercontent.com/78892041/224601321-e1f297db-8763-441f-b247-3ef9868fe96a.png)|
 | **Autor**| m.corredor |
