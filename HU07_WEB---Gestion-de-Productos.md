@@ -11,4 +11,5 @@
 | | * Para ver el detalle de los productos la lista debe permitir seleccionar el producto a consultar. |
 | | * Los productos deben desplegar dentro de la información de detalle una imagen del producto |encabezando el listado de las propiedades del detalle|
 | **Mockups**|![Catalog  - Signin](https://user-images.githubusercontent.com/78892041/224601124-d088b8c2-b3e8-4fa1-83d8-6c3d352c790d.png)|
+| **Pruebas**|De acuerdo con el plan de pruebas, serán pruebas unitarias, pruebas de exploración, e2e|
 | **Autor**| Mauricio Corredor |
