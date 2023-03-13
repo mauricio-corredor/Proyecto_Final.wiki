@@ -1,4 +1,15 @@
-...
+El plan de trabajo se ha establecido bajo los siguientes parámetros.
+
+1. Dimensionado para ser ejecutado en tres sprints, los dos primeros de dos (2) semanas y el tercero de tres (3) semanas.
+2. Los noventa (90) puntos de historia de usuario han sido distribuidos en los tres sprints, asignando un promedio aproximado de 13 puntos por semana.
+3. Cada release, uno por cada sprint, tendrá un MPV que será entregado y probado mediante la aplicación de pruebas unitarias tal y como se ha establecido en la estrategia de pruebas del proyecto, esta actividad esta embebida en cada HU.
+4. De igual manera la infraestructura a desplegar en AWS se contempla a medida que se van ejecutando las HU por ende no existe una tarea especifica para esta actividad pero claramente esta contemplada dentro del estimado de PHU.
+5. Las labores de DevOps están definidas mediante el Pipeline de AWS y se incluyen de igual manera en las tareas especificas de las HU.
+
+Finalmente para la establecer de manera gráfica el plan de trabajo se ha hecho uso de una vista de ***user story map*** priorizando las diferentes Historias de usuario en los tres releases que están establecidos en las columnas mas a la derecha del cuadro. Cada Release tiene una finalidad definida en la columna de ***funcionalidad*** donde se establece la actividad principal y como esta esta dividida en cada sprint y el detalle de la HU involucrada en su cumplimiento.
+ 
+en la parte baja de la tabla se resume la cantidad de historias de usuario asignadas a cada sprint asi como los puntos de historia de usuario que son necesarios invertir para su desarrollo.
+
 
 |Épica|Funcionalidad|Release 1 | Release 2 | Release 3 |
 |---|---|---|---|---|
@@ -20,4 +31,4 @@
 |**TOTAL HUs**||**3**|**4**|**7**|
 |**TOTAL Puntos HU**||**23**|**26**|**41**|
 
- *(cant.:3 PHU.:23)*
+ *(version 1.0 - 12 marzo de 2023)*
