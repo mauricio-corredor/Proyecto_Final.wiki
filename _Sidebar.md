@@ -55,7 +55,7 @@
   * Resultados finales de experimentación
     * Evidencias de experimentación
     * Análisis de resultados
- * Documento de arquitectura (ver.S7)
+ * [Documento de arquitectura (ver.S7)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-Arquitectura-s7)
  * Plan de trabajo Proyecto final II
    * [Plan de trabajo inicial sprints 1 al 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3)
    * [Detalle historias de usuario sprint 1](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Historias-de-usuario-detalladas-Sprint-1)
