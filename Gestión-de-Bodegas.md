@@ -10,5 +10,5 @@
 | | * La información de los pedidos debe desplegarse en una pagina de la aplicación web en formato de tabla.|
 | | * La información de las bodegas creadas/modificadas debe persistir haciendo uso de un sistema de gestión de bases de datos relacional  |
 | | * Cada bodega debe poder identificarse con un identificador seguro y unico |
-| **Mockups**|[[https://user-images.githubusercontent.com/78892041/218348940-9ba8ae14-7642-45a5-80b1-5460065acfb8.png]]|
+| **Mockups**|![CrearBodega5](https://user-images.githubusercontent.com/78892041/224600609-886f783d-c1e8-4b01-9319-10bb59e330b0.png)|
 |Autor|m.corredor|
