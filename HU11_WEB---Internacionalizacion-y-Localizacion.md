@@ -2,7 +2,7 @@
 | Identificador | HU11_WEB |
 |---------------|-------|
 | **Nombre** | Internacionalizacion y Localizacion|
-| **Prioridad** | 9 |
+| **Prioridad** | 11 |
 | **Descripción** | Como Subgerente logístico de CPP quiero acceder a la aplicación con la informacion de mi país y en el formato que se maneja en mi país, incluyendo el lenguaje de mi escogencia español o inglés, para poder facilitar la lectura de la aplicación a personas que tengan inglés como primera lengua. |
 | **Criterios de aceptación** |* Para lograr el acceso a modulo, el usuario del sistema debe primero realizar login a la aplicación y validar que sea un usuario existente  |
 | | * Deberá tener una pantalla propia, al presionar el botón desde el homepage. la pantalla deberá mostrar los idiomas existentes para la aplicación y los países desde donde se opera|
