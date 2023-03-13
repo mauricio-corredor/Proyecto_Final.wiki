@@ -50,7 +50,7 @@
 **[07. Semana 7]()**
  
  * Version final del prototipo
-    * Prototipo web
+    * [Prototipo web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
     * [Prototipo móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final)
   * Resultados finales de experimentación
     * Evidencias de experimentación
