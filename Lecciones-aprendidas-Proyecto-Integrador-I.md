@@ -8,6 +8,6 @@
 |5|Entregas sobre la hora|Dedicación al final de la semana|Muy difícil comprometerse con algo así, dado que no es posible lograr trabajar con la misma carga durante todos los días de la semana.|
 |6|Pasamos por alto algunos entregables|Estábamos concentrados en finalizar el experimento|Revisar siempre la rubrica de entrega de tareas y compromisos|
 |7|Subestimar curvas de aprendizaje en nuevas herramientas/tecnologias|Nos basamos únicamente en manuales y documentación oficial para dar una baja puntuación de esfuerzo para determinada tarea. Esto nos llevó  a subestimar tareas y tener atrasos en las entregas. De esa situación aprendimos que toda tecnología requiere cierta curva de aprendizaje y qué hay que tenerla presente a la hora de hacer las estimaciones.|Mayor documentación frente a una nueva herramienta o funcionalidad antes de lanzarse a hacer planeaciones o estimaciones|
-|8||||
+|8|El diseño y planeación es una tarea critica y sumamente importante|Quizás el enfoque siempre esta en desarrollar código y probarlo, pero es mas importante tener una buena planeación y prospectiva, de esta manera se garantiza que el desarrollo sea llevado a cabo bajo lineamientos y alcances claros disminuyendo la incertidumbre y posibles fallas. En este proyecto se evidencio que planear y proyectar es bastante importante pero a la vez complicado y demanda buena dedicación, subestimar esta etapa puede causar grandes consecuencias.|Mejorar en la plantación, ser mas exhaustivos con la dedicación y análisis de detalles y riesgos.|
 
 
