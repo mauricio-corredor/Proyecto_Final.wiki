@@ -32,3 +32,4 @@ en la parte baja de la tabla se resume la cantidad de historias de usuario asign
 |**TOTAL Puntos HU**||**23**|**29**|**36**|
 
  *(version 1.0 - 12 marzo de 2023)*
+ *(version 1.1 - 19 marzo de 2023)*
