@@ -67,7 +67,8 @@
  * Detalle historias de usuario sprint 1 (final)
  * Version final del prototipo
    * [Prototipo final web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
-   * Prototipo final móvil
+   * [Prototipo final móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final/_edit)
+   * [Documentación técnica y guía de usuario]()
  * Presentación prototipos web y móvil final
  * Documento lecciones aprendidas Proyecto I
  * Video explicativo entrega
