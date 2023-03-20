@@ -1,3 +1,4 @@
+### A continuación se relacionan las lecciones aprendidas del equipo frente a lo evidenciado en el transcurso del Proyecto Integrador I.
 
 |#|Descripción lección aprendida|Causas|Compromisos/Acciones de mejora|
 |---|---|---|---|
