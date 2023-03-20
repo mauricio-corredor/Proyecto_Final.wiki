@@ -16,4 +16,4 @@ A continuación se relacionan las HUs detalladas para las dos aplicaciones, web 
 |1|[HU05-MOVIL](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Consumidor-API-backend)|Consumidor API backend|**Como** Desarrollador del sistema **Quiero** poder consumir el API del backend mediante el cual se accede a los datos de productos y ordenes de compra **Para** poder tener acceso a los datos del sistema y poder ofrecerlos a los servicios locales de la aplicación. |1|9|1|d.moreno|
 |**TOTAL**|||||**9**|||
 
-La totalidad de HUs pueden verse en el plan general de desarrollo en el siguiente link.
+La totalidad de HUs pueden verse en el plan general de desarrollo en el siguiente [link](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3).
