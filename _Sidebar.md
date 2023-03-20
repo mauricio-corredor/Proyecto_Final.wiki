@@ -68,7 +68,7 @@
  * Version final del prototipo
    * [Prototipo final web](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-web)
    * [Prototipo final móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final/_edit)
-   * [Documentación técnica y guía de usuario]()
+   * [Documentación técnica y guía de usuario](https://github.com/mauricio-corredor/Proyecto_Final/wiki/documentation-tecnica-prototipos-web-y-movil)
  * Presentación prototipos web y móvil final
  * Documento lecciones aprendidas Proyecto I
  * Video explicativo entrega
