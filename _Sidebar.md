@@ -63,7 +63,7 @@
 
 **[08. Semana 8]()**
  
- * Documento final de arquitectura (ver.s8)
+ * [Documento final de arquitectura (ver.s8)](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Documento-de-arquitectura-s8)
  * Detalle historias de usuario sprint 1 (final)
  * Version final del prototipo
  * Presentación prototipos web y móvil final
