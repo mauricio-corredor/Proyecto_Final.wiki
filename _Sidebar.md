@@ -70,5 +70,5 @@
    * [Prototipo final móvil](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Prototipo-Movil-Final/_edit)
    * [Documentación técnica y guía de usuario](https://github.com/mauricio-corredor/Proyecto_Final/wiki/documentation-tecnica-prototipos-web-y-movil)
  * Documento lecciones aprendidas Proyecto I
- * Plan de trabajo y tablero JIRA
+ * [Plan de trabajo y tablero Jira/GitHub](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Tableros-de-control)
  * Video explicativo entrega
