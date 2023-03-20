@@ -72,4 +72,4 @@
  * Documento lecciones aprendidas Proyecto I
  * [Plan de trabajo y tablero Jira/GitHub](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Tableros-de-control)
  * Video explicativo entrega
- * [Análisis de resultados]()
+ * [Análisis de resultado experimento](https://uniandes-my.sharepoint.com/:b:/g/personal/d_moreno11_uniandes_edu_co/EUwlRdogbEdNobwL6XQVlnMBh6OqVKfkZE4ap7LfmVhA4Q?e=bUPXdx)
