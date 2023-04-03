@@ -4,7 +4,7 @@
 
 **[01. Sprint 1]()** - _(27mar-16abr)_
  
-* [Detalles de HUs]()
+* [Detalle de HUs](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-1)
 
 * [Burndown Chart]() _(act.2abr)_
 
