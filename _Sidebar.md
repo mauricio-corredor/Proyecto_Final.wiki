@@ -5,39 +5,26 @@
 **[01. Sprint 1]()** - _(27mar-16abr)_
  
 * [Detalle de HUs](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-1)
-
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-1) _(act.2abr)_
-
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.2abr)_
-
 * [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-1) _(act.2abr)_
-
 * [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.2abr)_
-
 * [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
 **[02. Sprint 2]()** - _(17abr-30abr)_
  
 * Burndown Chart 
-
 * Velocity Chart 
-
 * Value Chart 
-
 * Tablero del proyecto
-
 * Video Video explicativo entrega
 
 **[03. Sprint 3]()** - _(1may-21may)_
  
 * Burndown Chart 
-
 * Velocity Chart 
-
 * Value Chart 
-
 * Tablero del proyecto
-
 * Video Video explicativo entrega
 
 **[04. Entrega Final ]()** - _(22may-28may)_
