@@ -14,7 +14,7 @@
 
 * [Tablero del proyecto]() _(act.2abr)_
 
-* [Video Video explicativo entrega]()
+* [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
 **[02. Sprint 2]()** - _(17abr-30abr)_
  
