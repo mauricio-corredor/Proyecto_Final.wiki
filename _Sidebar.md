@@ -12,7 +12,7 @@
 
 * [Value Chart]() _(act.2abr)_
 
-* [Tablero del proyecto]() _(act.2abr)_
+* [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.2abr)_
 
 * [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
