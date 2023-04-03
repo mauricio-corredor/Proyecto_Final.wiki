@@ -1,10 +1,20 @@
-**00 - Proyecto 2**
-  * Sprint 1
+***
+
+**B - Proyecto 2**
+
+**[01. Sprint 1]()** - _(27mar-16abr)_
  
-** Burndown
- ** ...
+* [Burndown Chart]() _(act.2abr)_
+
+* [Velocity Chart]() _(act.2abr)_
+
+* [Value Chart]() _(act.2abr)_
+
+***
+
+**A - Proyecto 1**
  
-[00. Roadmap Proyecto I](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Roadmap-Proyecto-I)
+**[00. Roadmap Proyecto I](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Roadmap-Proyecto-I)**
 
 **[01. Semana 1]()**
 * [Epicas y Features](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Epicas-y-Features)
