@@ -10,7 +10,7 @@
 
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.2abr)_
 
-* [Value Chart]() _(act.2abr)_
+* [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-1) _(act.2abr)_
 
 * [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.2abr)_
 
