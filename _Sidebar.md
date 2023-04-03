@@ -6,7 +6,7 @@
  
 * [Detalle de HUs](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-1)
 
-* [Burndown Chart]() _(act.2abr)_
+* [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/turndown-chart-sprint-1) _(act.2abr)_
 
 * [Velocity Chart]() _(act.2abr)_
 
