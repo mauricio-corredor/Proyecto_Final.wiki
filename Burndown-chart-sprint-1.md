@@ -7,7 +7,7 @@ A continuación se relacionara la gráfica de burndown chart actualizado a la fe
 ### B. Conclusión sobre el avance
 * **(2 abril 2023)** - Como se observa en la gráfica anterior, aun no se han finalizado ninguna de las 3 HU planteadas para este sprint, se ha avanzado en su desarrollo como se observa en le tablero de [Jira](https://tesis202201.atlassian.net/projects/MISOPRY2?selectedItem=com.atlassian.plugins.atlassian-connect-plugin:simple.reports.jira__simple-reports) (ver figura abajo) pero no se ha logrado completar en este 50% del sprint con la totalidad de criterios de aceptación para cada HU.  
 
-_<Imagen de burndown basado en issues por HU>_
+_(Imagen de burndown basado en issues por HU)_
 
 ![image](https://user-images.githubusercontent.com/78182716/229404337-89357519-4701-478b-bfdc-2344f9f956d5.png)
 
