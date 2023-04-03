@@ -8,7 +8,7 @@
 
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-1) _(act.2abr)_
 
-* [Velocity Chart]() _(act.2abr)_
+* [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.2abr)_
 
 * [Value Chart]() _(act.2abr)_
 
