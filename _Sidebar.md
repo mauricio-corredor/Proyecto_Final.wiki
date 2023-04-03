@@ -12,7 +12,11 @@
 
 * [Value Chart]() _(act.2abr)_
 
-**[01. Sprint 2]()** - _(17abr-30abr)_
+* [Tablero del proyecto]() _(act.2abr)_
+
+* [Video Video explicativo entrega]()
+
+**[02. Sprint 2]()** - _(17abr-30abr)_
  
 * Burndown Chart 
 
@@ -20,7 +24,11 @@
 
 * Value Chart 
 
-**[01. Sprint 3]()** - _(1may-21may)_
+* Tablero del proyecto
+
+* Video Video explicativo entrega
+
+**[03. Sprint 3]()** - _(1may-21may)_
  
 * Burndown Chart 
 
@@ -28,10 +36,12 @@
 
 * Value Chart 
 
-**[01. Entrega Final ]()** - _(22may-28may)_
+* Tablero del proyecto
+
+* Video Video explicativo entrega
+
+**[04. Entrega Final ]()** - _(22may-28may)_
  
-
-
 ***
 
 **A - Proyecto 1**
