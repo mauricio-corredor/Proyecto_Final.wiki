@@ -4,6 +4,8 @@
 
 **[01. Sprint 1]()** - _(27mar-16abr)_
  
+* [Detalles de HUs]()
+
 * [Burndown Chart]() _(act.2abr)_
 
 * [Velocity Chart]() _(act.2abr)_
