@@ -6,7 +6,7 @@ A continuación, mediante las siguientes figuras representan el valor ganado del
 
 _Figura 1 - Value chart para avance del sprint 1_
 
-![value_chart_sprint1](https://user-images.githubusercontent.com/78182716/229406890-d13d2a36-a13d-4bcd-80a0-e4ae1eea8a87.png)
+![value_chart_sprint1](https://user-images.githubusercontent.com/78182716/229407288-441a89ed-ea95-4ee9-9523-d4b3db50956e.png)
 
 ### B. Conclusión sobre el avance
 * **(2 abril 2023)** - No se evidencia aun valor ganado para el proyecto _(cumulative Earned Business Value)_ dado que no se han cerrado historias de usuario aun en el proyecto, se proyecta sean cerradas en la segunda semana del sprint.
