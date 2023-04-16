@@ -13,6 +13,7 @@
 
 **[02. Sprint 2]()** - _(17abr-30abr)_
  
+* [Detalle HUs Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2)
 * Burndown Chart 
 * Velocity Chart 
 * Value Chart 
