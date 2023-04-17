@@ -9,7 +9,7 @@
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-1) _(act.16abr)_
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.16abr)_
 * [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-1) _(act.16abr)_
-* [Release Burndown Chart]() _(act.16abr)_
+* [Release Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Release-burndown-chart-sprint-1) _(act.16abr)_
 * [Code Coverage Chart]() _(act.16abr)_
 * [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.16abr)_
 * [Video Video explicativo entregas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
