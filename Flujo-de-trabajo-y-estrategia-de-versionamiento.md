@@ -11,7 +11,7 @@ Como estrategia se han determinado los siguientes lineamientos.
   * luego de adicionará el simbolo "-"
   * finalizando el nombre con el componente a loa cual pertenece, como por ejemplo, _movil_, _web-backend_ o _web-frontend_
   * un ejemplo de nombre de rama será: `feature/HU004_web-backend`
-* Luego de revisión del código y ejecución de pruebas locales. El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”.
+* Luego de revisión del código y ejecución de pruebas locales. El proceso de integración debe hacerse siguiendo la modalidad “***squash and merge***”.
 * Nadie escribirá en Releases o Develop, sino en las ramas de features.
 
 De manera gráfica el flujo de trabajo se muestra en la siguiente figura.
