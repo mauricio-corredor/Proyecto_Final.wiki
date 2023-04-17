@@ -4,15 +4,17 @@
 
 **[01. Sprint 1]()** - _(27mar-16abr)_
  
+* [Estrategia de versonamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle de HUs Sprint 1](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-1)
-* [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-1) _(act.2abr)_
-* [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.2abr)_
-* [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-1) _(act.2abr)_
-* [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.2abr)_
+* [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-1) _(act.16abr)_
+* [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-1) _(act.16abr)_
+* [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-1) _(act.16abr)_
+* [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.16abr)_
 * [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
 **[02. Sprint 2]()** - _(17abr-30abr)_
  
+* [Estrategia de versonamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle HUs Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2)
 * Burndown Chart 
 * Velocity Chart 
