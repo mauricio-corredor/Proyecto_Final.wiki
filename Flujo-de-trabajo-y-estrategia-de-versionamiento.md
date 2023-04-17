@@ -10,7 +10,7 @@ Como estrategia se han determinado los siguientes lineamientos.
   * luego del cual se establecerá el nombre de la historia de usuario. eg. HUXX, donde XX representa el numero dado a esta HU en la plantación del sprint respectivo.
   * luego de adicionará el simbolo "-"
   * finalizando el nombre con el componente a loa cual pertenece, como por ejemplo, _movil_, _web-backend_ o _web-frontend_
-  * un ejemplo de nombre de rama será: `feature/HU002_`
+  * un ejemplo de nombre de rama será: `feature/HU004_web-backend`
 
  
 
