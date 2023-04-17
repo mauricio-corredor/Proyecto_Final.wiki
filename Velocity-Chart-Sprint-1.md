@@ -7,12 +7,11 @@ Como se ha planteado desde el dimensionamiesto del proyecto, se ha establecido u
 
 _Figura 2 - Velocity chart para cierre del sprint 1_
 
-![velocity chart sprint 1 final](https://user-images.githubusercontent.com/78182716/232365064-27b6402b-a309-4406-a5ba-5809727caf94.png)
+![velocity chart sprint 1 final](https://user-images.githubusercontent.com/78182716/232366735-d2260fa0-2faf-44d4-914d-ff743e0ee380.png)
 
 ### B. Conclusión sobre el cierre
 
-De acuerdo al valor generado para el proyecto se evidencia mediante la figura 2 que la velocidad del equipo alcance los **19 PHU/sprint** estando mu cerca de la meta planteada que era originalmente de 24PHU, los 4PHU se adeudadnos para el sprint 2 tal y como se vera en la gráfica de _release burn down chart_.
-
+De acuerdo al valor generado para el proyecto se evidencia mediante la figura 2 que la velocidad del equipo alcance los **21 PHU/sprint** estando mu cerca de la meta planteada que era originalmente de 23PHU, los 2PHU se adeudadnos para el sprint 2 tal y como se vera en la gráfica de _release burn down chart_.
 
 ***
 ## 1. Avance semana 1 _(corte al 2 de abril de 2023)_
