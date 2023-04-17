@@ -12,6 +12,7 @@
 * [Release Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Release-burndown-chart-sprint-1) _(act.16abr)_
 * [Code Coverage Chart]() _(act.16abr)_
 * [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2) _(act.16abr)_
+* [Retrospectiva Sprint 1](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Retrospectiva-Sprint-1)
 * [Video Video explicativo entregas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
 **[02. Sprint 2]()** - _(17abr-30abr)_
