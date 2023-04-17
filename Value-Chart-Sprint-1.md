@@ -7,10 +7,10 @@ A continuación, mediante las siguientes figuras representan el valor ganado del
 
 _Figura 2 - Value chart para cierre del sprint 1_
 
-![business value chart sprint 1 final](https://user-images.githubusercontent.com/78182716/232366027-7628900f-d871-491f-8851-69a903308141.png)
+![business value chart sprint 1 final](https://user-images.githubusercontent.com/78182716/232366930-2ea24e67-9bbc-4e90-8558-5defc95a9c26.png)
 
 ### B. Conclusión sobre el cierre
-* Elvlaor ganado asciende hasta los 19PHU, se registra un retraso del 17% que se adeuda para ser ejecutado en en sprint 2
+* El valor ganado asciende hasta los 21PHU (91.3% del valor objetivo), se registra un retraso del 8.7% que se adeuda para ser ejecutado en en sprint 2.
 
 ***
 ## 1. Avance semana 1 _(corte al 2 de abril de 2023)_
