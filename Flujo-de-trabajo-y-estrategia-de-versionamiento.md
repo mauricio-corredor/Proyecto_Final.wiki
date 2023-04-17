@@ -11,11 +11,10 @@ Como estrategia se han determinado los siguientes lineamientos.
   * luego de adicionará el simbolo "-"
   * finalizando el nombre con el componente a loa cual pertenece, como por ejemplo, _movil_, _web-backend_ o _web-frontend_
   * un ejemplo de nombre de rama será: `feature/HU004_web-backend`
+* Luego de revisión del código y ejecución de pruebas locales. El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”.
+* Nadie escribirá en Releases o Develop, sino en las ramas de features.
 
- 
+De manera gráfica el flujo de trabajo se muestra en la siguiente figura.
 
-
-GITFLOW como flujo de trabajo (Releases, Develop y ramas para cada feature/HUXX), nadie escribirá en Releases o Develop, sino en las ramas de features. como flujo de trabajo (Master, Develop y ramas para cada feature/HUXX), nadie escribirá en Master o Develop, sino en las ramas de features. Estas últimas se deben integrar en la rama de Develop vía “pull requests” y estos “pull requests” deberán ser aprobados por miembros del equipo de desarrollo luego de revisión del código y ejecución de pruebas locales. El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”.
-
-![diagrama_ramas](https://user-images.githubusercontent.com/78182716/232360139-cd70bbfc-2ebf-45d9-b571-f748d0b03aba.png)
+![diagrama_ramas](https://user-images.githubusercontent.com/78182716/232362232-7ad3f2b3-f68a-4b1f-927c-5b012cd62aff.png)
 
