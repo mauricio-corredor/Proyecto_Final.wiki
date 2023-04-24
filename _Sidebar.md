@@ -20,7 +20,7 @@
 * [Estrategia de versionamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle HUs Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2)
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-2) 
-* Velocity Chart 
+* [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/velocity-chart-sprint-2) 
 * Value Chart 
 * Tablero del proyecto
 * Video Video explicativo entrega
