@@ -22,7 +22,7 @@
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-2) 
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/velocity-chart-sprint-2) 
 * [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/value-chart-sprint-2)
-* Tablero del proyecto
+* [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2)
 * Video Video explicativo entrega
 
 **[03. Sprint 3]()** - _(1may-21may)_
