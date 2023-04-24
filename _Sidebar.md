@@ -15,7 +15,7 @@
 * [Retrospectiva Sprint 1](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Retrospectiva-Sprint-1)
 * [Video Video explicativo entregas](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-1)
 
-**[02. Sprint 2]()** - _(17abr-30abr)_
+**[02. Sprint 2]()** - _(17abr-30abr)_ Actualiz.23abr
  
 * [Estrategia de versionamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle HUs Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2)
