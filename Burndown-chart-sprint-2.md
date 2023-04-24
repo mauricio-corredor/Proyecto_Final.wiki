@@ -1,4 +1,4 @@
-Para el sprint 21 se han planteado 5 [historias de usuario](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-1) con un total de 23 puntos de historia de usuario, un total de 14 PHU para la porción web de la aplicación y los restantes 9 para la porción móvil.
+Para el sprint 21 se han planteado 5 [historias de usuario](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2) con un total de 29 puntos de historia de usuario, un total de 20 PHU para la porción web de la aplicación y los restantes 9 para la porción móvil.
 A continuación se relacionara la gráfica de burndown chart para el cierre de cada una de las dos semanas del sprint 1.
 
 ***
