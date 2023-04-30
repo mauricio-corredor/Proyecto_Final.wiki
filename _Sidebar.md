@@ -29,7 +29,9 @@
 * [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-2)
 
 **[03. Sprint 3]()** - _(1may-21may)_
- 
+
+* [Estrategia de versionamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* [Detalle HUs Sprint 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-Usuario-Sprint-3) 
 * Burndown Chart 
 * Velocity Chart 
 * Value Chart 
