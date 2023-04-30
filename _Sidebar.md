@@ -26,7 +26,7 @@
 * [Code Coverage Chart]() 
 * [Tablero del proyecto](https://tesis202201.atlassian.net/jira/software/projects/MISOPRY2/boards/2)
 * [Retrospectiva Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Retrospectiva-Sprint-2)
-* [Video Video explicativo entrega]()
+* [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-2)
 
 **[03. Sprint 3]()** - _(1may-21may)_
  
