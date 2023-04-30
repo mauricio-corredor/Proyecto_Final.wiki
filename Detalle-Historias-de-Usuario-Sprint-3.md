@@ -1,4 +1,4 @@
-A continuación se relacionan las HUs detalladas para las dos aplicaciones, web y móvil, que componen el sistema, se han detallado los criterios de aceptación y puntos de historia, solo se presentan las asignadas al **sprint 1**.
+A continuación se relacionan las HUs detalladas para las dos aplicaciones, web y móvil, que componen el sistema, se han detallado los criterios de aceptación y puntos de historia, solo se presentan las asignadas al **sprint 3** conforme al [plan](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3) trazado en Proyecto 1.
 
 ## Historias de usuario aplicación web
 
