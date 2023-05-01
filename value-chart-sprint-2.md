@@ -6,10 +6,11 @@ A continuación, mediante las siguientes figuras representan el valor ganado del
 ### A. Value Chart cierre Sprint 2
 
 _Figura 2 - Value chart para cierre del sprint 2_
+![business_value_chart_semana_2_sprint_2](https://user-images.githubusercontent.com/78182716/235408328-a250cd0c-8a42-4ea1-a2c7-f889987d584e.png)
 
 
 ### B. Conclusión sobre el cierre
-* 
+* Se esta por detrás del objetivo planteado a la fecha que era tener un valor ganado de 52 PHU logrando tan solo 42 PHU, lo que equivale a un **valor ganado de 80.7%**, la deuda técnica asciende a 10 PHU y ya se ha contemplado en la historias del sprint 3. 
 
 ***
 ## 1. Avance semana 1 _(corte al 23 de abril de 2023)_
