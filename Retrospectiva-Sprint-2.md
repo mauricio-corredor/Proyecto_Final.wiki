@@ -30,8 +30,11 @@ Como **herramienta** se hace uso de un tablero en Miro al que tiene acceso el eq
 8. Finalmente, basados en los compromisos grupales se procede a establecer acciones de mejora que permitan tanto individual como grupalmente generar acciones que lleven a potenciar el desempeño del equipo. 
 ---
 ## C - Resultados
-A continuation se relaciona el resultado del ejercicio de retrospectiva del equipo, se evidencia un enfoque hacia la debilidad en la ejecución de pruebas unitarias y la priorización y manejo del tiempo.
+A continuation se relaciona el resultado del ejercicio de retrospectiva del equipo, se evidencia una mejoría frente al diseño y ejecución de pruebas unitarias pero se ha identificado una debilidad en cuanto a la priorización y ejecución de tareas de manera uniforme a través del sprint.
 
+![retrospectiva_estrella de mar - sprint 2](https://user-images.githubusercontent.com/78182716/235405296-62f7042a-6a02-4a78-aa20-c443160c23e0.png)
 
-en este sentido el equipo ha definido una serie de compromisos direccionados hacia la adquisición de mayores conocimientos y mejora en el manejo del tiempo. Del mismo modo el equipo se compromete a adelantar las tareas a lo largo del sprint evitando dejar demasiada acumulación de tareas para el fin de semana de la entrega.
+en este sentido el equipo ha definido una serie de compromisos direccionados hacia el manejo del tiempo, priorizaron de tareas y seguimiento continuo del progreso del equipo mediante reuniones mas periódicas, puntuales pero que sirva como evidencia de la buena ejecución y del avance continuo del desarrollo.
+
+![retrospectiva - decisiones y compromisos - sprint 2](https://user-images.githubusercontent.com/78182716/235405376-201b524c-f956-4b44-ab9f-034bb68becd4.png)
 
