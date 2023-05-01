@@ -1,6 +1,35 @@
-A continuación se relacionan las HUs detalladas para las dos aplicaciones, web y móvil, que componen el sistema, se han detallado los criterios de aceptación y puntos de historia, solo se presentan las asignadas al **sprint 3** conforme al [plan](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3) trazado en Proyecto 1.
+## 1. Generalidades plan de ejecución de las HU para el sprint 3
 
-## Historias de usuario aplicación web
+A continuación se relacionan las HUs detalladas para las dos aplicaciones, web y móvil, que componen el sistema, se han detallado los criterios de aceptación y puntos de historia, solo se presentan las asignadas al **sprint 3** conforme al [plan general](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Plan-de-trabajo-sprints-1-al-3) trazado en Proyecto 1.
+
+Para este Sprint 3 las historias de usuario planteadas son:
+
+### A. Para la porción web del sistema
+
+1. **HU06_WEB**: **Como** Gerente de Ventas **quiero** poder visualizar las órdenes de compra por vendedor **para** poder analizar sus rendimientos y poder el proceso de ventas.
+
+2. **HU08_WEB**: **Como** Gerente de Ventas **quiero** poder consultar el espacio disponible de almacenamiento en una bodega en especifico **para** poder analizar que productos pueden ser almacenados allí y generar las respectivas sugerencias de compra.
+
+3. **HU09_WEB**: **Como** Gerente de Ventas **quiero** poder consultar de manera automática la capacidad de almacenamiento de un producto especifico sobre una bodega en particular basado en su espacio disponible **para** poder verificar la capacidad de almacenamiento y generar sugerencia de compra.
+
+### B. Para la porción móvil del sistema
+
+1. **HU01_MOVIL**: **Como** Vendedor **Quiero** poder generar ordenes de compra directamente sobre la aplicación para un cliente específico **Para** suplir los productos que el cliente requiera.
+
+2. **HU03-MOVIL**: **Como** Vendedor **Quiero** poder consultar el estado de las ordenes de compra que he generado sobre el sistema **Para** poder determinar analizar el estado del proceso de cada una de ellas y usar dicha información para actualizar cualquier información al cliente.
+
+3. **HU04-MOVIL**: **Como** Vendedor **Quiero** poder establecer para mi usuario en la aplicación el idioma predeterminado y la localización **Para** que la interfaz sea ajustada según mis necesidades.
+
+Las seis (6) historias de usuario reverenciadas anteriormente poseen un **estimado de 36 puntos de historia de usuario** para ser ejecutados en las tres semanas de ejecución programadas.
+
+### C. Deuda tecnica del sprint 2
+Del Sprint 2 han quedado dos PHU de la porción móvil relacionada al criterio de aceptación **"e"** de la HU02-MOVIL que puede verse en su detalle [aquí](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Consulta-de-Productos-en-Bodega), dicha deuda será planteada como una historia adicional de deuda técnica y se ejecutara posterior al desarrollo de la HU01-MOVIL ya que su aceptación esta directamente relacionada con la capacidad de creación de ordenes de compra.
+
+## 2. Detalle de HU a ser ejecutadas en el sprint 3
+ 
+El cuadro siguiente relaciona las HU para el sprint 3 y sus respectivos detalles y criterios de aceptación.
+
+### A. HUs porción web
 
 |#|Identificador HU|Nombre HU|Descripción|Sub_tarea|PHU|Sprint|Responsable|
 |---|---|---|---|---|---|---|---|
