@@ -6,9 +6,10 @@ Como se ha planteado desde el dimensionamiesto del proyecto, se ha establecido u
 ### A. Velocity Chart Sprint 2 entrega final
 
 _Figura 2 - Velocity chart para cierre del sprint 2_
+![velocity_chart_semana_2_sprint_2](https://user-images.githubusercontent.com/78182716/235408028-604302ba-1d0d-4a0a-a59d-09f042371ae1.png)
 
 ### B. Conclusión sobre el cierre
-
+Se evidencia que la velocidad del equipo se mantiene, logrando nuevamente quemar un total de **21 PHU (10.5PHU/semana)**, lo que es una señal cierta de la capacidad del equipo pero que según su calculo, va a forzar que sea elevada para lograr al menos a 15PHU/semana para lograr el objetivo del proyecto.  
 
 ***
 ## 1. Avance semana 1 _(corte al 23 de abril de 2023)_
