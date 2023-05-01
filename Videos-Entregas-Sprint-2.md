@@ -2,4 +2,4 @@
 
 * [Link al video Semana 1 (23 abril 2023)](https://uniandes.voicethread.com/share/22759433/)
 
-* [Link al video Semana 2 (30 abril 2023)]()
+* [Link al video Semana 2 (30 abril 2023)](https://uniandes.voicethread.com/share/22842642/)
