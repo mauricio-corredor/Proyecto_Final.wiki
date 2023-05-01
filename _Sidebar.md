@@ -17,7 +17,7 @@
 
 **[02. Sprint 2]()** - _(17abr-30abr)_ [Actualiz.30abr]
  
-* [Release Sprint 2]()
+* [Release Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/releases/tag/v2.0.0)
 * [Estrategia de versionamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle HUs Sprint 2](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-usuario-Sprint-2)
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-chart-sprint-2) 
