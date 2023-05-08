@@ -37,7 +37,7 @@
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-3) 
 * [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-3)
 * [Tablero del proyecto](https://github.com/users/mauricio-corredor/projects/1)
-* Video Video explicativo entrega
+* [Video Video explicativo entrega](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Videos-Entregas-Sprint-3)
 
 **[04. Entrega Final ]()** - _(22may-28may)_
  
