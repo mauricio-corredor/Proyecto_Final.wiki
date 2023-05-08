@@ -36,7 +36,7 @@
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-Chart-Sprint-3) 
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-3) 
 * Value Chart 
-* Tablero del proyecto
+* [Tablero del proyecto](https://github.com/users/mauricio-corredor/projects/1)
 * Video Video explicativo entrega
 
 **[04. Entrega Final ]()** - _(22may-28may)_
