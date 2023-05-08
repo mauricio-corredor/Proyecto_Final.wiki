@@ -2,7 +2,7 @@ Para el sprint 3 se han planteado 6 [historias de usuario](https://github.com/ma
 A continuación se relacionara la gráfica de burndown chart para el cierre de cada una de las dos semanas del sprint 1.
 
 ***
-## 3. Avance semana 3 _(corte al 28 de mayo de 2023)_
+## 3. Avance semana 3 _(corte al 21 de mayo de 2023)_
 
 ### A. Burndown Chart Sprint 3
 
@@ -12,7 +12,7 @@ _Figura 3 - Burndown chart para cierre del sprint 3_
 
 ***
 
-## 2. Avance semana 2 _(corte al 21 de mayo de 2023)_
+## 2. Avance semana 2 _(corte al 14 de mayo de 2023)_
 
 ### A. Burndown Chart Sprint 3
 
