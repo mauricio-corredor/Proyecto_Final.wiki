@@ -1,7 +1,7 @@
 Como se ha planteado desde el dimensionamiesto del proyecto, se ha establecido una historial del equipo logrando unos 12 PHU por semana de labor, la siguientes figuras representan la velocidad del equipo para el cierre de cada una de las 3 semanas planteadas para la ejecución del sprint 3.
 
 ***
-## 3. Avance semana 3 _(corte al 28 de mayo de 2023)_
+## 3. Avance semana 3 _(corte al 21 de mayo de 2023)_
 
 ### A. Velocity Chart Sprint 3 entrega final
 
@@ -10,7 +10,7 @@ _Figura 3 - Velocity chart para cierre del sprint 2_
 ### B. Conclusión sobre el cierre
 
 ***
-## 2. Avance semana 2 _(corte al 21 de mayo de 2023)_
+## 2. Avance semana 2 _(corte al 14 de mayo de 2023)_
 ### A. Velocity Chart Sprint 3
 
 _Figura 2 - Velocity chart para avance del sprint 3_
