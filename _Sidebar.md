@@ -33,7 +33,7 @@
 
 * [Estrategia de versionamiento](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Detalle HUs Sprint 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-Usuario-Sprint-3) 
-* Burndown Chart 
+* [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-Chart-Sprint-3) 
 * Velocity Chart 
 * Value Chart 
 * Tablero del proyecto
