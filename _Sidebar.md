@@ -35,7 +35,7 @@
 * [Detalle HUs Sprint 3](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Detalle-Historias-de-Usuario-Sprint-3) 
 * [Burndown Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Burndown-Chart-Sprint-3) 
 * [Velocity Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Velocity-Chart-Sprint-3) 
-* Value Chart 
+* [Value Chart](https://github.com/mauricio-corredor/Proyecto_Final/wiki/Value-Chart-Sprint-3)
 * [Tablero del proyecto](https://github.com/users/mauricio-corredor/projects/1)
 * Video Video explicativo entrega
 
