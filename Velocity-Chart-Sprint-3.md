@@ -14,9 +14,10 @@ _Figura 3 - Velocity chart para cierre del sprint 2_
 ### A. Velocity Chart Sprint 3
 
 _Figura 2 - Velocity chart para avance del sprint 3_
+![velocity_chart_sprint_2_semana_2](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/9956433b-ce42-4d01-a1a4-70aad8739961)
 
 ### B. Conclusión sobre el avance
-
+Al cierre de la semana 2 del sprint 3 se evidencia una velocidad de 14PHU, un promedio de 7PHU, haciendo la salvedad que hacen solo referencia a los PHU planeados del sprint 3 no contemplando los que son referentes a la deuda técnica del sprint anterior. De igual manera es de resaltar que para esta semana la velocidad del equipo alcanzo los 11PHU con lo cual se evidencia que este indicador no ha dejado de estar estable y consecuente con la estadística de rendimiento del equipo.
 ***
 ## 1. Avance semana 1 _(corte al 7 de mayo de 2023)_
 ### A. Velocity Chart Sprint 3
