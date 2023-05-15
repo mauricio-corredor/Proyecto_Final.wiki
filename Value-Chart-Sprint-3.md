@@ -14,8 +14,10 @@ _Figura 3 - Value chart para cierre del sprint 3_
 ### A. Value Chart Sprint 3
 
 _Figura 2 - Value chart para avance del sprint 3_
+![value_chart_sprint_2_semana_2](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/245ee6e5-5cf2-47ef-8f12-e281cf5837e6)
 
 ### B. Conclusión sobre el avance
+Con el vance de la semana 2 del sprint 3, es decir finalizada la semana 6 de todo el proyecto, se cuenta con un **valor ganado del 64%** (56PHU quemados de los 88 planteados en todo el proyecto).  Con el planteamiento anterior resta para la ultima semana de desarrollo un 36% que equivale a 32PHU. A la fecha debería estar el avance por un 86%, lo que equivale a un **retraso de aproximadamente 22%**.
 
 ***
 ## 1. Avance semana 1 _(corte al 7 de mayo de 2023)_
