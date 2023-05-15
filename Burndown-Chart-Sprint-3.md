@@ -17,9 +17,11 @@ _Figura 3 - Burndown chart para cierre del sprint 3_
 ### A. Burndown Chart Sprint 3
 
 _Figura 2 - Burndown chart para avance 2 del sprint 3_
+![burndown_chart_sprint_2_semana_2](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/0cd9e4ef-8353-4dd1-aece-7b9c72564bad)
 
 ### B. Conclusión sobre el avance
-
+Para la segunda semana del sprint 3 se han quemado un total de **11 puntos de historia de usuario**, con lo cual se cumple con el objetivo por semana que es obtener una velocidad de aproximadamente 12 PHU.
+De manera global para el sprint se lleva un **avance del 30.5%**, lo que significa que para la tercera semana del sprint 3 se debe alcanzar una totalidad de 25 PHU, una velocidad alta desde el punto de vista cuantitativo pero con el avance realizado en varias de las tareas se proyecta lograr este objetivo.
 ***
 
 ## 1. Avance semana 1 _(corte al 7 de mayo de 2023)_
