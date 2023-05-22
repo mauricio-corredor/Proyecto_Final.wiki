@@ -3,6 +3,7 @@ Como se  resalta arriba, se plantea para el proyecto realizar un release al fina
 
 _Figura 1 - Release burn down chart al cierre del sprint 2_
 
-![release_burndown_chart_semana_2_sprint_2](https://user-images.githubusercontent.com/78182716/235409170-fefe6b1f-1356-4477-ab7a-fb212e8bf849.png)
+![release_burndown_chart_sprint_3_semana_3](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/179ccd91-1a84-4337-b280-42aba2bb986b)
 
-La gráfica muestra para el sprint 2 un **trabajo realizado de 21PHU** quedando un **trabajo pendiente de 10PHU**, estos PHU serán sumados para el sprint 3 que tendrá ademas una adición de 36PHU, con lo cual la presión de desempeño subirá un poco. De continuar esta tendencia para el sprint 3 se tendrá una trabajo total de 46PHU. La velocidad esperada por semana sera de 15PHU para cumplir co del objetivo.
+
+La gráfica muestra para el sprint 3 un **trabajo realizado de 44PHU** quedando un **trabajo pendiente de 2PHU**, estos PHU serán al final la deuda técnica con que quedará el proyecto, de acuerdo al calculo se requerirán aún de 0.05 sprints (aproximadamente. 1 dio de labor) para finalizar con un indicador del 100%.
