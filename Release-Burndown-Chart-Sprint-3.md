@@ -6,4 +6,4 @@ _Figura 1 - Release burn down chart al cierre del sprint 2_
 ![release_burndown_chart_sprint_3_semana_3](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/179ccd91-1a84-4337-b280-42aba2bb986b)
 
 
-La gráfica muestra para el sprint 3 un **trabajo realizado de 44PHU** quedando un **trabajo pendiente de 2PHU**, estos PHU serán al final la deuda técnica con que quedará el proyecto, de acuerdo al calculo se requerirán aún de 0.05 sprints (aproximadamente. 1 dio de labor) para finalizar con un indicador del 100%.
+La gráfica muestra para el sprint 3 un **trabajo realizado de 44PHU** quedando un **trabajo pendiente de 2PHU**, estos PHU serán al final la deuda técnica con que quedará el proyecto, de acuerdo al calculo se **requerirán aún de 0.05 sprints** (aproximadamente. 1 día de labor) para finalizar con un indicador del 100%.
