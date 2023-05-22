@@ -14,7 +14,24 @@ Para esta semana 3 se logro una velocidad de 29 PHU, siendo el mayor indicador d
 
 Estos dos factores resultan en el saldo de la deuda técnica así como la evacuación de los PHU proyectados del sprint 3, haciendo un calculo general se puede concluir.
 1. La **velocidad promedio del equipo** por semana fue de aproximadamente **12.3 PHU**. cercana a la velocidad estadística del equipo que se sitúa en los 12 PHU, pero aún por debajo de lo que se buscaba que era de **12.6 PHU/Semana**.
-2. La velocidad del equipo tuvo una curva ascendente a lo largo de la ejecución del proyecto,  
+2. La velocidad del equipo tuvo una curva ascendente a lo largo de la ejecución del proyecto, siendo por semana la siguiente:
+
+> |Semana|Velocidad|
+> |---|---|
+> |1|7|
+> |2|14|
+> |3|9|
+> |4|12|
+> |5|4|
+> |6|11|
+> |7|29|
+
+La siguiente figura muestra dicha tendencia de manera gráfica.
+ 
+![tendencia_velocidad_semanal](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/3206e674-8b95-479e-af7f-9e18481ab921)
+
+
+
 ***
 ## 2. Avance semana 2 _(corte al 14 de mayo de 2023)_
 ### A. Velocity Chart Sprint 3
