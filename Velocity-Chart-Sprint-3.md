@@ -4,11 +4,17 @@ Como se ha planteado desde el dimensionamiesto del proyecto, se ha establecido u
 ## 3. Avance semana 3 _(corte al 21 de mayo de 2023)_
 
 ### A. Velocity Chart Sprint 3 entrega final
-
 _Figura 3 - Velocity chart para cierre del sprint 2_
+![velocity_chart_sprint_2_semana_3](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/e70585ef-ae51-4d48-ae1e-2ea3007262a8)
 
 ### B. Conclusión sobre el cierre
+Para esta semana 3 se logro una velocidad de 29 PHU, siendo el mayor indicador de todas las 7 semanas de los 3 sprints, esta circunstancia fue consecuencia de dos factores principalmente.
+1. Primero, para el sprint 3 se calcularon mayor numero de historias y por ende mayor numero de puntos de historia de usuario, lo que equivalía a labores en diferentes frentes y aunque habían avances no se lograban cumplir con todos los criterios de aceptación y por ende la velocidad aparente del equipo de manera cuantitativa se veía reducida. Para la semana 2 la **velocidad paso de 4 PHU a 11 PHU**, principalmente porque se iniciaban a cerrarse tareas avanzadas en la primera semana y porque se afianzaban las tareas mas complicadas.
+2. El segundo factor importante fue la presión anímica del equipo por terminar en el tiempo estipulado la totalidad de labores e historias, esto causo un total compromiso del equipo para la ultima semana y por ello la velocidad logró **aumentar hasta los 29 PHU**.  
 
+Estos dos factores resultan en el saldo de la deuda técnica así como la evacuación de los PHU proyectados del sprint 3, haciendo un calculo general se puede concluir.
+1. La **velocidad promedio del equipo** por semana fue de aproximadamente **12.3 PHU**. cercana a la velocidad estadística del equipo que se sitúa en los 12 PHU, pero aún por debajo de lo que se buscaba que era de **12.6 PHU/Semana**.
+2. La velocidad del equipo tuvo una curva ascendente a lo largo de la ejecución del proyecto,  
 ***
 ## 2. Avance semana 2 _(corte al 14 de mayo de 2023)_
 ### A. Velocity Chart Sprint 3
