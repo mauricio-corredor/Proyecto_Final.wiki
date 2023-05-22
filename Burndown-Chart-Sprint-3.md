@@ -5,10 +5,12 @@ A continuación se relacionara la gráfica de burndown chart para el cierre de c
 ## 3. Avance semana 3 _(corte al 21 de mayo de 2023)_
 
 ### A. Burndown Chart Sprint 3
-
-_Figura 3 - Burndown chart para cierre del sprint 3_
+![burndown_chart_sprint_2_semana_3](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/8490bdb0-e72c-4fe9-acd7-a42cdfc3b029)
 
 ### B. Conclusión sobre entrega final.
+Para el cierre del sprint 3 (semana 3) se han logrado quemar un total de **44 puntos de historia de usuario** (PHU).
+El sprint 3 planteaba un total de **36 PHU** propios de la programación de este, mas unos **10 PHU** que se tratan de deuda técnica de los sprint 1 y 2, de esta manera se tenia un objetivo total de *46 PHU**.
+De los anteriores PHU se lograron quemar 44 quedando tan solo una deuda técnica de 2 PHU, lo que equivale a decir que se evacuaron 86 de 88 PHU proyectados para todo el proyecto o lo que es lo mismo, se ***logro culminar un 97.72%*** del proyecto.
 
 ***
 
@@ -29,8 +31,7 @@ De manera global para el sprint se lleva un **avance del 30.5%**, lo que signifi
 ### A. Burndown Chart Sprint 3
 
 _Figura 1 - Burndown chart para avance 1 del sprint 3_
-
-![burdownchart_sprint3_semana_1](https://user-images.githubusercontent.com/78182716/236735450-df1bbd51-1a0f-469e-97c3-6f5bb314622d.png)
+![burdownchart_sprint3_semana_1](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/9d115dba-2efe-4b01-ba80-5f88b1d3f406)
 
 ### B. Conclusión sobre el avance
 Se observa un avance de 4 (sobre 36 en total) puntos de historia de usuario referidas a las nuevas actividades planteadas para el sprint 3.
