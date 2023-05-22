@@ -4,10 +4,11 @@ A continuación, mediante las siguientes figuras representan el valor ganado del
 ## 3. Avance semana 3 _(corte al 21 de mayo de 2023)_
 
 ### A. Value Chart cierre Sprint 3
-
 _Figura 3 - Value chart para cierre del sprint 3_
+![value_chart_sprint_2_semana_3](https://github.com/mauricio-corredor/Proyecto_Final/assets/78182716/e3f8a436-3bcb-401e-8550-46fc7cbdc4ed)
 
 ### B. Conclusión sobre el cierre
+La curva de los sprints 1 y 2 mostraban un rezago y mostraba una tendencia marcada hacia no lo gran cubrir el valor de negocio planteado, pero con la ejecución del sprint 3 esta curva tomo un ritmo ascendente logrando llegar hasta el 97.72% delvalor total del proyecto.
 
 ***
 ## 2. Avance semana 2 _(corte al 14 de mayo de 2023)_
